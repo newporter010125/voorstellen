@@ -11,7 +11,7 @@
  --nacht:#111111; --nacht-2:#1a1c1f; --nacht-3:#24272b; --lijn-donker:#30343a; --op-nacht:#ffffff; --op-nacht-zacht:#b4bdc6;
  --blauw:#1479c0; --blauw-d:#0f5f98; --op-blauw:#ffffff; --cta:#2db2ed; --cta-h:#58c3f0; --op-cta:#111111;
  --papier:#ffffff; --tint:#f1f5f8; --tint-blauw:#e6f1f9; --lijn:#dce2e8; --inkt:#111111; --tekst:#30343a; --gedempt:#5e656d;
- --scrim:rgba(17,17,17,.86); --scrim-0:rgba(17,17,17,0); --schaduw:0 18px 40px -18px rgba(17,17,17,.35);
+ --scrim:rgba(17,17,17,.86); --scrim-0:rgba(17,17,17,0); --sluier-1:rgba(17,17,17,.92); --sluier-2:rgba(17,17,17,.82); --sluier-3:rgba(17,17,17,.45); --wa:#25d366; --op-wa:#ffffff; --schaduw:0 18px 40px -18px rgba(17,17,17,.35);
  --font:'Schibsted Grotesk',system-ui,sans-serif;
  --np-cta:var(--cta); --np-op-cta:var(--op-cta); --np-ink:var(--inkt); --np-r:6px;
  --r:6px; --r-groot:10px; --max:1280px; --gut:clamp(18px,4vw,48px);
@@ -73,8 +73,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .hd-knop{min-height:46px}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(var(--gut),1fr) minmax(0,620px) minmax(0,564px) minmax(0,1fr);background:var(--nacht);color:var(--op-nacht);min-height:min(680px,calc(100svh - 110px))}
-.hero-tekst{grid-column:2;align-self:center;padding:var(--s4) var(--s5) var(--s4) 0}
+.hero{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(var(--gut),1fr) minmax(0,640px) minmax(0,544px) minmax(0,1fr);background:var(--nacht);color:var(--op-nacht);min-height:min(680px,calc(100svh - 110px))}
+.hero-tekst{position:relative;z-index:2;grid-column:2;align-self:center;padding:var(--s4) var(--s5) var(--s4) 0}
 .hero-slogan{color:var(--cta);font-weight:600;font-size:1.05rem;margin-bottom:var(--s2)}
 .hero h1{color:var(--op-nacht)}
 .hero-zin{margin-top:var(--s3);font-size:1.15rem;line-height:1.55;color:var(--op-nacht-zacht);max-width:44ch}
@@ -86,12 +86,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .hero-snel ul{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
 .hero-snel a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--lijn-donker);border-radius:999px;text-decoration:none;font-size:var(--t-klein);font-weight:500;color:var(--op-nacht);background:var(--nacht-2)}
 .hero-snel a:hover{border-color:var(--cta);color:var(--cta)}
-.hero-foto{grid-column:3 / 5;margin:0;position:relative;min-height:100%}
-.hero-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;background:var(--nacht-2)}
-.hero-kaart{position:absolute;left:var(--s4);bottom:var(--s4);display:flex;gap:14px;align-items:center;padding:16px 20px;background:var(--papier);color:var(--tekst);border-radius:var(--r-groot);box-shadow:var(--schaduw);font-size:var(--t-klein);line-height:1.4}
+.hero-achtergrond{position:absolute;inset:0;z-index:0}
+.hero-achtergrond img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;background:var(--nacht-2)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--sluier-1) 0%,var(--sluier-2) 38%,var(--sluier-3) 58%,var(--scrim-0) 82%)}
+.hero-kaart{position:absolute;z-index:2;right:max(var(--gut),calc((100% - var(--max)) / 2 + var(--gut)));bottom:var(--s4);display:flex;gap:14px;align-items:center;padding:16px 20px;background:var(--papier);color:var(--tekst);border-radius:var(--r-groot);box-shadow:var(--schaduw);font-size:var(--t-klein);line-height:1.4}
 .hero-kaart .ic{width:34px;height:34px;padding:7px;border-radius:50%;background:var(--tint-blauw);color:var(--blauw)}
 .hero-kaart b{color:var(--inkt)}
 .hero-kaart a{font-weight:800;font-size:1.15rem;color:var(--inkt);text-decoration:none}
+
+/* whatsapp, zoals op zijn huidige site */
+.wa-knop{position:fixed;right:20px;bottom:20px;z-index:65;display:flex;align-items:center;gap:10px;text-decoration:none}
+.wa-knop .ic{width:60px;height:60px;padding:14px;border-radius:50%;background:var(--wa);color:var(--op-wa);box-shadow:var(--schaduw)}
+.wa-label{padding:6px 10px;border-radius:var(--r);background:var(--papier);color:var(--inkt);font-weight:600;font-size:var(--t-klein);box-shadow:var(--schaduw)}
+.wa-knop:hover .ic{transform:scale(1.05)}
+.wa-knop .ic{transition:transform .15s}
 
 /* usp-strook */
 .usp{background:var(--papier);border-bottom:1px solid var(--lijn)}
@@ -259,7 +267,8 @@ a.ck-rij:hover b{color:var(--cta)}
  .hd-nav{display:none}
  .hd-tel{margin-left:auto}
  .hero{grid-template-columns:minmax(0,1fr)}
- .hero-foto{grid-column:1;order:-1;min-height:0;aspect-ratio:16/9}
+ .hero::before{background:linear-gradient(180deg,var(--sluier-3) 0%,var(--sluier-2) 45%,var(--sluier-1) 100%)}
+ .hero-kaart{position:relative;right:auto;bottom:auto;grid-column:1;justify-self:start;margin:0 var(--gut) var(--s4)}
  .hero-tekst{grid-column:1;padding:var(--s5) var(--gut)}
  .usp-in{grid-template-columns:repeat(2,minmax(0,1fr))}
  .usp-in div:nth-child(3){padding-left:0;border-left:0}
@@ -276,8 +285,11 @@ a.ck-rij:hover b{color:var(--cta)}
  .hd-logo img{height:36px}
  .hd-tel{font-size:.95rem}
  .hd-knop{display:none}
- .hero-foto{aspect-ratio:4/3}
- .hero-kaart{left:12px;right:12px;bottom:12px;padding:12px 14px}
+ .hero-tekst{padding-top:var(--s6)}
+ .hero-kaart{padding:12px 14px}
+ .wa-knop{bottom:84px;right:14px}
+ .wa-label{display:none}
+ .wa-knop .ic{width:52px;height:52px;padding:12px}
  .vinken{grid-template-columns:minmax(0,1fr)}
  .hero-acties .knop{flex:1 1 100%}
  .usp-in{grid-template-columns:minmax(0,1fr)}
@@ -295,7 +307,7 @@ a.ck-rij:hover b{color:var(--cta)}
  .ft-in{grid-template-columns:minmax(0,1fr)}
  .ft-bot a{margin:0 var(--s2) 0 0}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.knop,.knop .ic,.tegel img{transition:none}.tegel:hover img{transform:none}.knop:active{transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.knop,.knop .ic,.tegel img{transition:none}.tegel:hover img{transform:none}.wa-knop .ic{transition:none}.knop:active{transform:none}}
 
 /* --- vaste Newporter-onderdelen (generator/basis.py) --- */
 .np-balk{position:relative;z-index:60;background:#14181d;color:#e9edf1;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 16px}
@@ -324,6 +336,7 @@ a.ck-rij:hover b{color:var(--cta)}
  <symbol id="i-meter" viewBox="0 0 24 24"><path d="M3 17 17 3l4 4L7 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m7 13 2 2m1-5 2 2m1-5 2 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
  <symbol id="i-gesprek" viewBox="0 0 24 24"><path d="M4 5h11v8H8l-4 3zM15 9h5v8l-3-2h-6v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
  <symbol id="i-deur" viewBox="0 0 24 24"><path d="M4 21V4h16v17M2 21h20M4 9h16M4 14h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+ <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 5 5.1-1.3A9.8 9.8 0 1 0 12 2.2zm0 17.9c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 1 1 12 20.1zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2z"/></symbol>
  <symbol id="i-pijl" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
 </svg>
 
@@ -365,10 +378,11 @@ a.ck-rij:hover b{color:var(--cta)}
     </ul>
    </div>
   </div>
-  <figure class="hero-foto">
-   <img src="https://cupidoor.nl/wp-content/uploads/2026/03/Afbeelding-153.jpeg" width="1440" height="1235" alt="Antraciet sectionaaldeur, geplaatst door Cupidoor" fetchpriority="high">
-   <figcaption class="hero-kaart"><svg class="ic"><use href="#i-klok"/></svg><span><b>Storing?</b> Dag en nacht bereikbaar<br><a href="tel:+31643978138">06 43 97 81 38</a></span></figcaption>
-  </figure>
+  <picture class="hero-achtergrond">
+   <source media="(max-width:700px)" srcset="https://cupidoor.nl/wp-content/uploads/2026/07/Ontwerp-zonder-titel-49.png">
+   <img src="https://cupidoor.nl/wp-content/uploads/2026/07/Jouw-alineatekst-4.png" width="1920" height="1080" alt="Antraciet garagedeur bij een woning" fetchpriority="high">
+  </picture>
+  <p class="hero-kaart"><svg class="ic"><use href="#i-klok"/></svg><span><b>Storing?</b> Dag en nacht bereikbaar<br><a href="tel:+31643978138">06 43 97 81 38</a></span></p>
  </section>
 
  <section class="usp" aria-label="Waarom Cupidoor in het kort">
@@ -638,6 +652,7 @@ a.ck-rij:hover b{color:var(--cta)}
  </div>
  <div class="wrap ft-bot"><span>Cupidoor, Valkenswaard</span><span><a href="#top">Privacyverklaring</a> <a href="#top">Algemene voorwaarden</a></span></div>
 </footer>
+<a class="wa-knop" href="https://api.whatsapp.com/send?phone=31643978138" aria-label="Stuur Cupidoor een WhatsApp-bericht"><span class="wa-label">Vragen?</span><svg class="ic"><use href="#i-whatsapp"/></svg></a>
 <script>
 document.querySelectorAll('a[data-product]').forEach(function(a){a.addEventListener('click',function(){var r=document.querySelector('input[name=product][value="'+a.dataset.product+'"]');if(r)r.checked=true;});});
 </script>
