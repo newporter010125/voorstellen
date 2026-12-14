@@ -16,7 +16,7 @@
  --np-cta:var(--cta); --np-op-cta:var(--op-cta); --np-ink:var(--inkt); --np-r:6px;
  --r:6px; --r-groot:10px; --max:1280px; --gut:clamp(18px,4vw,48px);
  --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:72px; --s7:104px;
- --t-hero:clamp(2.4rem,1.2rem + 3.6vw,4.4rem); --t-h2:clamp(1.9rem,1.2rem + 2vw,2.9rem); --t-h3:1.25rem; --t-body:1.0625rem; --t-klein:.9375rem;
+ --t-hero:clamp(2.2rem,1.2rem + 2.6vw,3.5rem); --t-h2:clamp(1.9rem,1.2rem + 2vw,2.9rem); --t-h3:1.25rem; --t-body:1.0625rem; --t-klein:.9375rem;
 }
 *,*::before,*::after{box-sizing:border-box}
 html,body{overflow-x:clip}
@@ -73,15 +73,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .hd-knop{min-height:46px}
 
 /* hero */
-.hero{display:grid;grid-template-columns:minmax(var(--gut),1fr) minmax(0,560px) minmax(0,624px) minmax(0,1fr);background:var(--nacht);color:var(--op-nacht);min-height:min(680px,calc(100svh - 110px))}
-.hero-tekst{grid-column:2;align-self:center;padding:var(--s5) var(--s5) var(--s5) 0}
+.hero{display:grid;grid-template-columns:minmax(var(--gut),1fr) minmax(0,620px) minmax(0,564px) minmax(0,1fr);background:var(--nacht);color:var(--op-nacht);min-height:min(680px,calc(100svh - 110px))}
+.hero-tekst{grid-column:2;align-self:center;padding:var(--s4) var(--s5) var(--s4) 0}
 .hero-slogan{color:var(--cta);font-weight:600;font-size:1.05rem;margin-bottom:var(--s2)}
 .hero h1{color:var(--op-nacht)}
 .hero-zin{margin-top:var(--s3);font-size:1.15rem;line-height:1.55;color:var(--op-nacht-zacht);max-width:44ch}
 .hero .vinken{margin-top:var(--s3)}
 .hero .vinken li{color:var(--op-nacht);font-weight:500}
-.hero-acties{margin-top:var(--s4);display:flex;flex-wrap:wrap;gap:12px}
-.hero-snel{margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid var(--lijn-donker)}
+.hero-acties{margin-top:var(--s3);display:flex;flex-wrap:wrap;gap:12px}
+.hero-snel{margin-top:var(--s3);padding-top:var(--s2);border-top:1px solid var(--lijn-donker)}
 .hero-snel p{font-weight:600;font-size:var(--t-klein);color:var(--op-nacht-zacht)}
 .hero-snel ul{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
 .hero-snel a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--lijn-donker);border-radius:999px;text-decoration:none;font-size:var(--t-klein);font-weight:500;color:var(--op-nacht);background:var(--nacht-2)}
