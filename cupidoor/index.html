@@ -1,18 +1,20 @@
-<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Garagedeuren en bedrijfsdeuren op maat | Cupidoor Valkenswaard</title><meta name="description" content="Cupidoor uit Valkenswaard: garagedeuren, openslaande deuren, bedrijfsdeuren en snelloopdeuren op maat. Advies, inmeten, montage en een 24/7 storingsdienst."><style>/* newporter: richting=catalogus · klus=offerte+assortiment · hero=kies-je-situatie · signature=keuzehulp met zijn eigen offerte-opties, eigen deurfoto's als keuzetegels in de hero */
-/* kritiek: risico = standaard deurenbedrijf-site met dienstenkaarten; opgelost door de hero zelf de eerste offertekeuze te maken, eigen projectfoto's, specs als tabel en het storingsnummer als eigen band */
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Garagedeuren en bedrijfsdeuren op maat | Cupidoor Valkenswaard</title><meta name="description" content="Cupidoor uit Valkenswaard: garagedeuren, openslaande deuren, bedrijfsdeuren en snelloopdeuren op maat. Advies, inmeten, montage en een 24/7 storingsdienst."><style>/* newporter: richting=werkplaats · klus=offerte+assortiment · hero=beeld-voorop · signature=zijn eigen antraciet sectionaaldeur schermbreed, met daaronder een keuzehulp van grote eigen deurfoto's */
+/* kritiek: risico = braaf wit sjabloon met kleine kaartjes; opgelost met donkere hero en keuzehulp in zijn logozwart, eigen foto's groot, logoblauw alleen als signaal (knoppen, storingsband) */
 @font-face{font-family:'Schibsted Grotesk';font-weight:400;font-display:swap;src:url(../assets/fonts/schibsted-grotesk-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Schibsted Grotesk';font-weight:600;font-display:swap;src:url(../assets/fonts/schibsted-grotesk-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Schibsted Grotesk';font-weight:800;font-display:swap;src:url(../assets/fonts/schibsted-grotesk-latin-800-normal.woff2) format('woff2')}
 
 :root{
- /* uit de live site (merkkleuren.js, 14-12): logozwart #000 -> inkt #111111 (afgeleid), logoblauw #1479c0, knop #2db2ed met zwarte tekst */
- --inkt:#111111; --tekst:#2a2d31; --gedempt:#5a6068; --blauw:#1479c0; --cta:#2db2ed; --cta-h:#1f9fd8; --op-cta:#111111;
- --papier:#ffffff; --tint:#eef4f9; --lijn:#d6dde4; --donker:#111111; --op-donker:#ffffff; --op-donker-zacht:#b9c3cc;
+ /* uit de live site (merkkleuren.js, 14-12): logozwart #000 -> nacht #111111 (afgeleid), logoblauw #1479c0, knop #2db2ed met zwarte tekst */
+ --nacht:#111111; --nacht-2:#1a1c1f; --lijn-donker:#2e3238; --op-nacht:#ffffff; --op-nacht-zacht:#b4bdc6;
+ --blauw:#1479c0; --op-blauw:#ffffff; --cta:#2db2ed; --cta-h:#5cc4f1; --op-cta:#111111;
+ --papier:#ffffff; --tint:#eef3f7; --lijn:#d6dde4; --inkt:#111111; --tekst:#2a2d31; --gedempt:#5a6068;
+ --scrim:rgba(17,17,17,.82); --scrim-0:rgba(17,17,17,0);
  --font:'Schibsted Grotesk',system-ui,sans-serif;
  --np-cta:var(--cta); --np-op-cta:var(--op-cta); --np-ink:var(--inkt); --np-r:2px;
  --r:2px; --max:1280px; --gut:clamp(18px,4vw,48px);
- --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:72px; --s7:112px; --s8:144px;
- --t-hero:clamp(2.1rem,1.2rem + 3.2vw,4rem); --t-h2:clamp(2rem,1.3rem + 2vw,3.1rem); --t-h3:1.35rem; --t-body:1.0625rem; --t-klein:.9375rem;
+ --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:72px; --s7:112px;
+ --t-hero:clamp(2.5rem,1.2rem + 4vw,5rem); --t-h2:clamp(2rem,1.2rem + 2.3vw,3.2rem); --t-h3:1.4rem; --t-body:1.0625rem; --t-klein:.9375rem;
 }
 *,*::before,*::after{box-sizing:border-box}
 html,body{overflow-x:clip}
@@ -21,99 +23,98 @@ body{margin:0;font-family:var(--font);font-size:var(--t-body);line-height:1.6;co
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3{font-family:var(--font);color:var(--inkt);margin:0;overflow-wrap:break-word;min-width:0}
-h1{font-size:var(--t-hero);font-weight:800;line-height:1.02;letter-spacing:-.025em}
-h2{font-size:var(--t-h2);font-weight:800;line-height:1.08;letter-spacing:-.02em;max-width:22ch}
-h3{font-size:var(--t-h3);font-weight:600;line-height:1.25}
+h1{font-size:var(--t-hero);font-weight:800;line-height:1;letter-spacing:-.03em}
+h2{font-size:var(--t-h2);font-weight:800;line-height:1.05;letter-spacing:-.025em;max-width:20ch}
+h3{font-size:var(--t-h3);font-weight:800;line-height:1.2;letter-spacing:-.01em}
 p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--blauw);outline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--cta);outline-offset:3px}
 
-/* knoppen: één stijl */
-.knop{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 var(--s3);border-radius:var(--r);font-weight:600;text-decoration:none;white-space:nowrap;border:0;cursor:pointer;font:600 1rem/1 var(--font)}
+/* knoppen: één stijl, twee varianten */
+.knop{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 var(--s3);border-radius:var(--r);text-decoration:none;white-space:nowrap;border:2px solid transparent;cursor:pointer;font:600 1.0625rem/1 var(--font);transition:background-color .15s,color .15s,border-color .15s}
 .knop-cta{background:var(--cta);color:var(--op-cta)}
 .knop-cta:hover{background:var(--cta-h)}
-.knop-cta:active{transform:translateY(1px)}
-.lijnlink{font-weight:600;color:var(--inkt);text-decoration:underline;text-decoration-color:var(--cta);text-decoration-thickness:2px;text-underline-offset:5px}
+.knop-lijn{border-color:var(--op-nacht-zacht);color:var(--op-nacht)}
+.knop-lijn:hover{border-color:var(--op-nacht)}
+.knop:active{transform:translateY(1px)}
+.lijnlink{font-weight:600;color:var(--inkt);text-decoration:underline;text-decoration-color:var(--blauw);text-decoration-thickness:2px;text-underline-offset:5px}
 .lijnlink:hover{text-decoration-color:var(--inkt)}
 
-/* header */
-.hd{border-bottom:1px solid var(--lijn);background:var(--papier)}
+/* header: licht, zodat zijn zwarte logo staat */
+.hd{background:var(--papier)}
 .hd-in{display:flex;align-items:center;gap:var(--s4);min-height:76px}
 .hd-logo img{height:46px;width:auto}
 .hd-nav{display:flex;gap:var(--s3);margin-left:auto}
-.hd-nav a{text-decoration:none;font-weight:500;color:var(--tekst)}
+.hd-nav a{text-decoration:none;font-weight:500}
 .hd-nav a:hover{color:var(--blauw)}
-.hd-tel{font-weight:600;text-decoration:none;color:var(--inkt)}
+.hd-tel{font-weight:700;text-decoration:none;color:var(--inkt)}
 
-/* hero: kop + de keuzehulp (signature) */
-.hero{padding:var(--s5) 0 var(--s5)}
-.hero-kop{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:var(--s5);align-items:end}
-.hero-zin{font-size:1.15rem;max-width:40ch}
-.hero-bel{margin-top:var(--s2);color:var(--gedempt)}
-.hero-bel a{color:var(--inkt);font-weight:600}
-.kh{margin-top:var(--s5)}
-.kh-vraag{font-weight:600;color:var(--inkt);font-size:1.1rem}
-.kies{list-style:none;margin:var(--s2) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s2)}
-.kies a{position:relative;display:block;height:100%;text-decoration:none;border-radius:var(--r);overflow:hidden;background:var(--tint);outline-offset:3px}
-.kies img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--tint)}
-.kies span{display:block;padding:14px 16px;font-weight:600;font-size:1.1rem;color:var(--inkt);background:var(--papier);border:1px solid var(--lijn);border-top:0}
-.kies a:hover span{border-color:var(--inkt)}
-.kies a[aria-current] span{background:var(--inkt);color:var(--op-donker);border-color:var(--inkt)}
-.kies .kies-storing{display:flex;flex-direction:column;justify-content:flex-end;min-height:100%;border:1px dashed transparent}
-.kies .kies-storing span{border-top:1px solid var(--lijn)}
-.kh-verder{margin-top:var(--s3);display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s5);padding:var(--s3);background:var(--tint);border-radius:var(--r)}
+/* hero: zijn eigen deur, schermbreed rechts */
+.hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);background:var(--nacht);color:var(--op-nacht);min-height:min(640px,calc(100svh - 108px))}
+.hero-tekst{align-self:center;padding:var(--s6) var(--s5) var(--s6) max(var(--gut),calc((100% - var(--max)) / 2 + var(--gut)))}
+.hero h1{color:var(--op-nacht)}
+.hero-zin{margin-top:var(--s3);font-size:1.25rem;line-height:1.5;color:var(--op-nacht-zacht);max-width:34ch}
+.hero-acties{margin-top:var(--s5);display:flex;flex-wrap:wrap;gap:12px}
+.hero-foto{margin:0;position:relative;min-height:100%}
+.hero-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;background:var(--nacht-2)}
+
+/* keuzehulp: grote eigen foto's */
+.kh{background:var(--nacht);padding:var(--s6) 0 var(--s7);border-top:1px solid var(--lijn-donker)}
+.kh h2{color:var(--op-nacht)}
+.kies{list-style:none;margin:var(--s4) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s2)}
+.kies a{position:relative;display:flex;align-items:flex-end;aspect-ratio:3/4;overflow:hidden;border-radius:var(--r);text-decoration:none;background:var(--nacht-2);outline-offset:4px}
+.kies img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .2s}
+.kies a::after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(var(--scrim-0),var(--scrim))}
+.kies span{position:relative;z-index:1;padding:var(--s3);font-size:1.5rem;font-weight:800;line-height:1.15;color:var(--op-nacht)}
+.kies a:hover img{opacity:.85}
+.kies a[aria-current]{box-shadow:0 0 0 3px var(--cta)}
+.kies .kies-storing{flex-direction:column;align-items:flex-start;justify-content:flex-end;background:var(--blauw)}
+.kies .kies-storing::after{display:none}
+.kies .kies-storing b{padding:0 var(--s3);font-size:clamp(3rem,2rem + 3vw,5rem);font-weight:800;line-height:1;color:var(--op-blauw);letter-spacing:-.03em}
+.kh-verder{margin-top:var(--s3);display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s5);padding:var(--s3);background:var(--nacht-2);border-radius:var(--r);color:var(--op-nacht)}
 .kh-verder[hidden]{display:none}
 .kh-rij{display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap}
-.kh-rij p{font-weight:600;color:var(--inkt)}
+.kh-rij p{font-weight:600}
 .kh-knoppen{display:flex;gap:8px;flex-wrap:wrap}
-.kh-knoppen button{min-height:44px;padding:0 var(--s2);border:1px solid var(--lijn);border-radius:var(--r);background:var(--papier);color:var(--inkt);font:500 var(--t-klein)/1 var(--font);cursor:pointer}
-.kh-knoppen button[aria-pressed="true"]{background:var(--inkt);border-color:var(--inkt);color:var(--op-donker)}
+.kh-knoppen button{min-height:44px;padding:0 var(--s2);border:1px solid var(--lijn-donker);border-radius:var(--r);background:var(--nacht);color:var(--op-nacht);font:500 var(--t-klein)/1 var(--font);cursor:pointer}
+.kh-knoppen button[aria-pressed="true"]{background:var(--cta);border-color:var(--cta);color:var(--op-cta)}
 .kh-verder .knop{margin-left:auto}
 
-/* deuren: catalogusblad */
-.deuren{padding:var(--s6) 0 var(--s6)}
-.deuren-grid{margin-top:var(--s5);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:var(--s4) var(--s4)}
-.deur{display:flex;flex-direction:column;gap:var(--s2);border-top:2px solid var(--inkt);padding-top:var(--s3)}
-.deur img{aspect-ratio:4/3;width:100%;object-fit:cover;border-radius:var(--r);background:var(--tint)}
-.deur p{color:var(--tekst)}
-.deur .lijnlink{margin-top:auto}
-.deur-groot{grid-row:span 2;gap:var(--s3)}
-.deur-groot img{aspect-ratio:1/1}
-.deur-groot h3{font-size:1.9rem;font-weight:800}
-.deur-tekst{display:flex;flex-direction:column;gap:var(--s2);align-items:flex-start}
-.deur-snel{grid-column:span 2;background:var(--tint);border-top-color:var(--blauw);padding:var(--s4)}
-.deur-snel p{max-width:52ch}
+/* deuren */
+.deuren{padding:var(--s7) 0 var(--s6)}
+.deuren-kop{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:var(--s5);align-items:end}
+.deuren-kop p{color:var(--gedempt)}
+.garage{margin-top:var(--s5);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:var(--s5);align-items:center}
+.garage img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);background:var(--tint)}
+.garage h3{font-size:2.2rem}
+.garage-tekst{display:flex;flex-direction:column;gap:var(--s2);align-items:flex-start}
 .specs{width:100%;border-collapse:collapse;margin:var(--s1) 0 var(--s2)}
-.specs th,.specs td{text-align:left;vertical-align:top;padding:12px 0;border-bottom:1px solid var(--lijn);font-size:var(--t-klein)}
-.specs th{width:30%;font-weight:600;color:var(--inkt);padding-right:var(--s2)}
+.specs th,.specs td{text-align:left;vertical-align:top;padding:12px 0;border-bottom:1px solid var(--lijn)}
+.specs th{width:36%;font-weight:600;color:var(--inkt);padding-right:var(--s2)}
+.duo{margin-top:var(--s6);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s5)}
+.deur{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.deur img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r);background:var(--tint);margin-bottom:var(--s1)}
+.snel{margin-top:var(--s6);padding-top:var(--s3);border-top:2px solid var(--inkt);max-width:none}
+.snel .lijnlink{margin-left:var(--s1)}
 
-/* storing: eigen band */
-.storing{background:var(--donker);color:var(--op-donker);padding:var(--s6) 0}
-.storing-in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s2) var(--s5);align-items:end}
-.storing h2{color:var(--op-donker)}
-.storing p{color:var(--op-donker-zacht);max-width:46ch;grid-column:1}
-.storing-nummer{grid-column:2;grid-row:1 / span 2;align-self:center;font-size:clamp(2rem,1rem + 3.4vw,3.8rem);font-weight:800;letter-spacing:-.02em;color:var(--cta);text-decoration:none;white-space:nowrap}
+/* storing: logoblauw */
+.storing{background:var(--blauw);color:var(--op-blauw);padding:var(--s6) 0}
+.storing-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s3) var(--s5)}
+.storing h2{color:var(--op-blauw)}
+.storing p{margin-top:12px;max-width:44ch}
+.storing-nummer{font-size:clamp(2.2rem,1rem + 4vw,4.6rem);font-weight:800;letter-spacing:-.03em;color:var(--op-blauw);text-decoration:none;white-space:nowrap}
 .storing-nummer:hover{text-decoration:underline}
 
-/* werk: één grote eigen foto */
-.werk{padding:var(--s7) 0 var(--s5)}
-.werk .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:var(--s5);align-items:end}
-.werk-foto{margin:0}
-.werk-foto img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r);background:var(--tint)}
-.werk-tekst p{margin-top:var(--s2)}
-
-/* zo gaat het: kop naast genummerde lijst */
-.zo{padding:var(--s7) 0}
-.zo-in{display:block}
-.zo-lijst{list-style:none;margin:var(--s5) 0 0;padding:0;counter-reset:stap;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 var(--s6)}
-.zo-lijst li{counter-increment:stap;display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 var(--s3);padding:var(--s4) 0;border-top:1px solid var(--lijn)}
-.zo-lijst li:nth-last-child(-n+2){border-bottom:1px solid var(--lijn)}
-.zo-lijst li::before{content:counter(stap);grid-row:span 2;font-size:2.6rem;font-weight:800;line-height:1;color:var(--blauw)}
-.zo-lijst p{margin-top:6px;max-width:52ch}
+/* zo gaat het: tijdlijn */
+.zo{padding:var(--s7) 0;background:var(--tint)}
+.zo-lijst{list-style:none;margin:var(--s5) 0 0;padding:0;counter-reset:stap;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s4);border-top:2px solid var(--inkt)}
+.zo-lijst li{counter-increment:stap;padding-top:var(--s3)}
+.zo-lijst li::before{content:counter(stap);display:block;font-size:3rem;font-weight:800;line-height:1;color:var(--blauw);margin-bottom:var(--s2)}
+.zo-lijst h3{font-size:1.25rem}
+.zo-lijst p{margin-top:8px}
 
 /* vragen */
-.vragen{padding:var(--s5) 0 var(--s7)}
-.vragen-in{display:block}
+.vragen{padding:var(--s7) 0}
 .vragen-lijst{margin-top:var(--s4);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 var(--s5);align-items:start}
 .vragen details{border-top:2px solid var(--inkt)}
 .vragen summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:var(--s3);padding:var(--s3) 0;font-weight:600;font-size:1.15rem;color:var(--inkt)}
@@ -122,22 +123,24 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .vragen details[open] summary::after{content:"\2212"}
 .vragen details p{padding:0 0 var(--s3);max-width:62ch}
 
-/* offerte: de keuzehulp */
-.offerte{background:var(--tint);padding:var(--s6) 0 var(--s7)}
+/* offerte: donker, formulier licht */
+.offerte{background:var(--nacht);color:var(--op-nacht);padding:var(--s7) 0}
 .offerte-in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:var(--s6);align-items:start}
-.offerte-intro p{margin-top:var(--s2);max-width:36ch}
-.gegevens{margin:var(--s5) 0 0;display:grid;gap:0}
-.gegevens div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:var(--s2);padding:12px 0;border-top:1px solid var(--lijn)}
-.gegevens dt{font-weight:600;color:var(--inkt);font-size:var(--t-klein)}
-.gegevens dd{margin:0}
-.form{background:var(--papier);padding:var(--s5);border-radius:var(--r);display:grid;gap:var(--s4)}
+.offerte h2{color:var(--op-nacht)}
+.offerte-intro p{margin-top:var(--s2);max-width:36ch;color:var(--op-nacht-zacht)}
+.gegevens{margin:var(--s5) 0 0}
+.gegevens div{display:grid;grid-template-columns:96px minmax(0,1fr);gap:var(--s2);padding:12px 0;border-top:1px solid var(--lijn-donker)}
+.gegevens dt{font-weight:600;font-size:var(--t-klein)}
+.gegevens dd{margin:0;color:var(--op-nacht-zacht)}
+.gegevens a{color:var(--op-nacht)}
+.form{background:var(--papier);color:var(--tekst);padding:var(--s5);border-radius:var(--r);display:grid;gap:var(--s4)}
 .form fieldset{border:0;margin:0;padding:0}
 .form legend{font-weight:600;color:var(--inkt);margin-bottom:12px;padding:0}
 .keus{display:flex;flex-wrap:wrap;gap:8px}
 .keus label{position:relative}
 .keus input{position:absolute;opacity:0;width:1px;height:1px}
 .keus span{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s2);border:1px solid var(--lijn);border-radius:var(--r);font-size:var(--t-klein);font-weight:500;cursor:pointer;background:var(--papier)}
-.keus input:checked + span{background:var(--inkt);border-color:var(--inkt);color:var(--op-donker)}
+.keus input:checked + span{background:var(--inkt);border-color:var(--inkt);color:var(--op-nacht)}
 .keus input:focus-visible + span{outline:3px solid var(--blauw);outline-offset:2px}
 .velden{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s2)}
 .velden .breed{grid-column:1 / -1}
@@ -148,21 +151,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .form .knop{justify-self:start}
 
 /* footer */
-.ft{padding:var(--s5) 0 var(--s6);border-top:1px solid var(--lijn)}
-.ft-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s5);align-items:start;font-size:var(--t-klein);color:var(--gedempt)}
-.ft-logo{height:40px;width:auto}
-.ft a{color:var(--tekst)}
+.ft{background:var(--nacht-2);color:var(--op-nacht-zacht);padding:var(--s5) 0 var(--s6)}
+.ft-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s5);font-size:var(--t-klein)}
+.ft-naam{font-size:1.4rem;font-weight:800;color:var(--op-nacht)}
+.ft a{color:var(--op-nacht)}
 
 @media (max-width:1020px){
  .hd-nav{display:none}
- .hero-kop{grid-template-columns:minmax(0,1fr);gap:var(--s2)}
+ .hero{grid-template-columns:minmax(0,1fr)}
+ .hero-foto{order:-1;min-height:0;aspect-ratio:16/10}
+ .hero-tekst{padding:var(--s5) var(--gut) var(--s5)}
  .kies{grid-template-columns:repeat(2,minmax(0,1fr))}
- .werk .wrap{grid-template-columns:minmax(0,1fr)}
- .zo-lijst{grid-template-columns:minmax(0,1fr)}
- .deuren-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
- .deur-groot{grid-column:1 / -1;grid-row:auto}
- .zo-in,.offerte-in{grid-template-columns:minmax(0,1fr);gap:var(--s4)}
- .vragen-lijst{grid-template-columns:minmax(0,1fr)}
+ .deuren-kop,.garage,.offerte-in{grid-template-columns:minmax(0,1fr);gap:var(--s4)}
+ .zo-lijst{grid-template-columns:repeat(2,minmax(0,1fr))}
  .ft-in{grid-template-columns:1fr 1fr}
 }
 @media (max-width:640px){
@@ -170,20 +171,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
  .hd-logo img{height:36px}
  .hd-tel{margin-left:auto;font-size:.95rem}
  .hd-knop{display:none}
- .hero{padding-top:var(--s3)}
- .hero-zin{font-size:1.05rem}
+ .hero-foto{aspect-ratio:4/3}
+ .hero-zin{font-size:1.1rem}
+ .hero-acties .knop{flex:1 1 100%}
  .kies{gap:10px}
- .kies span{font-size:1rem;padding:10px 12px}
+ .kies a{aspect-ratio:4/5}
+ .kies span{font-size:1.15rem;padding:var(--s2)}
+ .kies .kies-storing b{padding:0 var(--s2)}
  .kh-verder .knop{margin-left:0}
- .deuren-grid{grid-template-columns:minmax(0,1fr)}
- .deur-snel{grid-column:auto}
- .storing-in{grid-template-columns:minmax(0,1fr)}
- .storing-nummer{grid-column:1;grid-row:auto}
- .velden{grid-template-columns:minmax(0,1fr)}
+ .duo,.zo-lijst,.vragen-lijst,.velden{grid-template-columns:minmax(0,1fr)}
  .form{padding:var(--s3)}
  .ft-in{grid-template-columns:minmax(0,1fr)}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.knop-cta:active{transform:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.knop,.kies img{transition:none}.knop:active{transform:none}}
 
 /* --- vaste Newporter-onderdelen (generator/basis.py) --- */
 .np-balk{position:relative;z-index:60;background:#14181d;color:#e9edf1;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 16px}
@@ -202,7 +202,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
  <div class="wrap hd-in">
   <a class="hd-logo" href="#top" aria-label="Cupidoor, naar boven" data-logo><img src="https://cupidoor.nl/wp-content/uploads/2026/03/cropped-cropped-Afbeelding_156-removebg-preview-1.png" width="500" height="217" alt="Cupidoor"></a>
   <nav class="hd-nav" aria-label="Hoofdmenu">
-   <a href="#deuren">Deuren</a><a href="#werk">Geplaatst</a><a href="#zo">Zo gaat het</a><a href="#vragen">Vragen</a>
+   <a href="#deuren">Deuren</a><a href="#zo">Zo gaat het</a><a href="#vragen">Vragen</a><a href="#offerte">Contact</a>
   </nav>
   <a class="hd-tel" href="tel:+31643978138">06 43 97 81 38</a>
   <a class="knop knop-cta hd-knop" href="#offerte">Offerte</a>
@@ -211,50 +211,58 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 
 <main>
  <section class="hero" aria-labelledby="hero-kop">
-  <div class="wrap">
-   <div class="hero-kop">
-    <h1 id="hero-kop">Deuren die werken.<br>Service die blijft.</h1>
-    <div class="hero-zij">
-     <p class="hero-zin">Garagedeuren, openslaande deuren en bedrijfsdeuren op maat, gemonteerd door onze eigen monteurs uit Valkenswaard.</p>
-     <p class="hero-bel">Storing? Bel <a href="tel:+31643978138">06 43 97 81 38</a>, ook 's nachts.</p>
-    </div>
+  <div class="hero-tekst">
+   <h1 id="hero-kop">Deuren die werken.<br>Service die blijft.</h1>
+   <p class="hero-zin">Garagedeuren, openslaande deuren en bedrijfsdeuren op maat, gemonteerd door onze eigen monteurs uit Valkenswaard.</p>
+   <div class="hero-acties">
+    <a class="knop knop-cta" href="#keuzehulp">Stel je offerte samen</a>
+    <a class="knop knop-lijn" href="tel:+31643978138">Bel 06 43 97 81 38</a>
    </div>
-   <div class="kh" id="keuzehulp">
-    <p class="kh-vraag">Stel je offerte samen: wat zoek je?</p>
-    <ul class="kies">
-     <li><a href="#offerte" data-product="Garagedeur"><img src="https://cupidoor.nl/wp-content/uploads/2026/04/Afbeelding-181-e1775136037674.jpeg" width="481" height="481" alt="" fetchpriority="high"><span>Garagedeur</span></a></li>
-     <li><a href="#offerte" data-product="Openslaande deur"><img src="https://cupidoor.nl/wp-content/uploads/2026/04/Afbeelding-170-e1775136165374.jpeg" width="768" height="768" alt=""><span>Openslaande deur</span></a></li>
-     <li><a href="#offerte" data-product="Bedrijfsdeur"><img src="https://cupidoor.nl/wp-content/uploads/2026/04/Afbeelding-183-e1775136117823.jpeg" width="1200" height="1200" alt=""><span>Bedrijfsdeur</span></a></li>
-     <li><a href="#offerte" data-product="Reparatie &amp; Onderhoud" class="kies-storing"><span>Reparatie of onderhoud</span></a></li>
-    </ul>
-    <div class="kh-verder" hidden>
-     <div class="kh-rij"><p>Nieuwbouw of vervanging?</p><div class="kh-knoppen"><button type="button" data-situatie="Nieuwbouw">Nieuwbouw</button><button type="button" data-situatie="Vervanging bestaande deur">Vervanging</button></div></div>
-     <div class="kh-rij"><p>Bediening?</p><div class="kh-knoppen"><button type="button" data-bediening="Handmatig">Handmatig</button><button type="button" data-bediening="Elektrisch">Elektrisch</button><button type="button" data-bediening="Weet ik niet">Weet ik niet</button></div></div>
-     <a class="knop knop-cta" href="#offerte">Verder naar je gegevens</a>
-    </div>
+  </div>
+  <figure class="hero-foto">
+   <img src="https://cupidoor.nl/wp-content/uploads/2026/03/Afbeelding-153.jpeg" width="1440" height="1235" alt="Antraciet sectionaaldeur, geplaatst door Cupidoor" fetchpriority="high">
+  </figure>
+ </section>
+
+ <section class="kh" id="keuzehulp" aria-labelledby="kh-kop">
+  <div class="wrap">
+   <h2 id="kh-kop">Welke deur zoek je?</h2>
+   <ul class="kies">
+    <li><a href="#offerte" data-product="Garagedeur"><img src="https://cupidoor.nl/wp-content/uploads/2026/04/Afbeelding-181-e1775136037674.jpeg" width="481" height="481" alt="" loading="lazy"><span>Garagedeur</span></a></li>
+    <li><a href="#offerte" data-product="Openslaande deur"><img src="https://cupidoor.nl/wp-content/uploads/2026/04/Afbeelding-170-e1775136165374.jpeg" width="768" height="768" alt="" loading="lazy"><span>Openslaande deur</span></a></li>
+    <li><a href="#offerte" data-product="Bedrijfsdeur"><img src="https://cupidoor.nl/wp-content/uploads/2026/04/Afbeelding-183-e1775136117823.jpeg" width="1200" height="1200" alt="" loading="lazy"><span>Bedrijfsdeur</span></a></li>
+    <li><a href="#offerte" data-product="Reparatie &amp; Onderhoud" class="kies-storing"><b>24/7</b><span>Storing of reparatie</span></a></li>
+   </ul>
+   <div class="kh-verder" hidden>
+    <div class="kh-rij"><p>Nieuwbouw of vervanging?</p><div class="kh-knoppen"><button type="button" data-situatie="Nieuwbouw">Nieuwbouw</button><button type="button" data-situatie="Vervanging bestaande deur">Vervanging</button></div></div>
+    <div class="kh-rij"><p>Bediening?</p><div class="kh-knoppen"><button type="button" data-bediening="Handmatig">Handmatig</button><button type="button" data-bediening="Elektrisch">Elektrisch</button><button type="button" data-bediening="Weet ik niet">Weet ik niet</button></div></div>
+    <a class="knop knop-cta" href="#offerte">Verder naar je gegevens</a>
    </div>
   </div>
  </section>
 
  <section class="deuren" id="deuren" aria-labelledby="deuren-kop">
   <div class="wrap">
-   <h2 id="deuren-kop">Garagedeur, bedrijfsdeur of iets ertussenin</h2>
-   <div class="deuren-grid">
-    <article class="deur deur-groot">
-     <img src="https://cupidoor.nl/wp-content/uploads/2026/04/Afbeelding-168-e1775136217224.jpeg" width="481" height="481" alt="Groene sectionaal garagedeur in Weert">
-     <div class="deur-tekst">
-      <h3>Garagedeuren</h3>
-      <p>Sectionaal of zijwaarts, in jouw kleur en afwerking.</p>
-      <table class="specs">
-       <tbody>
-        <tr><th scope="row">Isolatie</th><td>Goed geïsoleerd</td></tr>
-        <tr><th scope="row">Bediening</th><td>Elektrisch, met obstakeldetectie</td></tr>
-        <tr><th scope="row">Montage</th><td>Eigen monteurs, met garantie</td></tr>
-       </tbody>
-      </table>
-      <a class="knop knop-cta" href="#offerte" data-product="Garagedeur">Offerte voor een garagedeur</a>
-     </div>
-    </article>
+   <div class="deuren-kop">
+    <h2 id="deuren-kop">Garagedeur, bedrijfsdeur of iets ertussenin</h2>
+    <p>Geplaatst in onder meer Weert, Tilburg, Oisterwijk, Heeze, Aalst en Maarheeze.</p>
+   </div>
+   <article class="garage">
+    <img src="https://cupidoor.nl/wp-content/uploads/2026/04/Afbeelding-168-e1775136217224.jpeg" width="481" height="481" alt="Groene sectionaal garagedeur in Weert" loading="lazy">
+    <div class="garage-tekst">
+     <h3>Garagedeuren</h3>
+     <p>Sectionaal of zijwaarts, in jouw kleur en afwerking.</p>
+     <table class="specs">
+      <tbody>
+       <tr><th scope="row">Isolatie</th><td>Goed geïsoleerd</td></tr>
+       <tr><th scope="row">Bediening</th><td>Elektrisch, met obstakeldetectie</td></tr>
+       <tr><th scope="row">Montage</th><td>Eigen monteurs, met garantie</td></tr>
+      </tbody>
+     </table>
+     <a class="knop knop-cta" href="#offerte" data-product="Garagedeur">Offerte garagedeur</a>
+    </div>
+   </article>
+   <div class="duo">
     <article class="deur">
      <img src="https://cupidoor.nl/wp-content/uploads/2026/04/Afbeelding-162-e1775135155468.jpeg" width="1200" height="1200" alt="Antraciet openslaande deuren in Aalst" loading="lazy">
      <h3>Openslaande deuren</h3>
@@ -267,47 +275,35 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
      <p>Voor hallen en magazijnen die de hele dag open en dicht gaan.</p>
      <a class="lijnlink" href="#offerte" data-product="Bedrijfsdeur">Offerte bedrijfsdeur</a>
     </article>
-    <article class="deur deur-snel">
-     <h3>Snelloopdeuren</h3>
-     <p>Minder energieverlies, vlotte doorstroming.</p>
-     <a class="lijnlink" href="#offerte" data-product="Snelloopdeur">Offerte snelloopdeur</a>
-    </article>
    </div>
+   <p class="snel"><b>Ook snelloopdeuren:</b> minder energieverlies en een vlotte doorstroming in magazijn of productie. <a class="lijnlink" href="#offerte" data-product="Snelloopdeur">Offerte snelloopdeur</a></p>
   </div>
  </section>
 
  <section class="storing" aria-labelledby="storing-kop">
   <div class="wrap storing-in">
-   <h2 id="storing-kop">Deur klemt of gaat niet meer open?</h2>
-   <p>Onze storingsdienst is dag en nacht bereikbaar, ook voor onderhoud en reparatie.</p>
+   <div>
+    <h2 id="storing-kop">Deur klemt of gaat niet meer open?</h2>
+    <p>Onze storingsdienst is dag en nacht bereikbaar, ook voor onderhoud en reparatie.</p>
+   </div>
    <a class="storing-nummer" href="tel:+31643978138">06 43 97 81 38</a>
   </div>
  </section>
 
- <section class="werk" id="werk" aria-labelledby="werk-kop">
-  <div class="wrap">
-   <figure class="werk-foto"><img src="https://cupidoor.nl/wp-content/uploads/2026/03/Afbeelding-153.jpeg" width="1440" height="1235" alt="Antraciet sectionaaldeur, geplaatst door Cupidoor" loading="lazy"></figure>
-   <div class="werk-tekst">
-    <h2 id="werk-kop">Geplaatst van Weert tot Oisterwijk</h2>
-    <p>Onze monteurs plaatsten deuren in onder meer Weert, Tilburg, Oisterwijk, Heeze, Aalst en Maarheeze.</p>
-   </div>
-  </div>
- </section>
-
  <section class="zo" id="zo" aria-labelledby="zo-kop">
-  <div class="wrap zo-in">
+  <div class="wrap">
    <h2 id="zo-kop">Zo plaatsen onze monteurs je deur</h2>
    <ol class="zo-lijst">
     <li><h3>Advies</h3><p>We bespreken je wensen en situatie en adviseren de deur die past.</p></li>
     <li><h3>Inmeten en offerte</h3><p>We meten op locatie in. Je krijgt een duidelijke offerte met een vaste prijs.</p></li>
-    <li><h3>Montage</h3><p>Na je akkoord plannen we de montage, uitgevoerd door onze eigen monteurs.</p></li>
-    <li><h3>Oplevering en service</h3><p>We controleren alles, leggen de bediening uit en blijven bereikbaar.</p></li>
+    <li><h3>Montage</h3><p>Na je akkoord plannen we de montage door onze eigen monteurs.</p></li>
+    <li><h3>Oplevering</h3><p>We controleren alles, leggen de bediening uit en blijven bereikbaar.</p></li>
    </ol>
   </div>
  </section>
 
  <section class="vragen" id="vragen" aria-labelledby="vragen-kop">
-  <div class="wrap vragen-in">
+  <div class="wrap">
    <h2 id="vragen-kop">Vragen over garagedeuren en montage</h2>
    <div class="vragen-lijst">
     <details><summary>Wat kost een garagedeur op maat?</summary><p>Dat hangt af van het type, de maat, de isolatie, de afwerking en opties zoals elektrische bediening, ramen of kleur. Vraag een vrijblijvende offerte aan, dan rekenen we het voor je uit.</p></details>
@@ -370,7 +366,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 
 <footer class="ft">
  <div class="wrap ft-in">
-  <img class="ft-logo" src="https://cupidoor.nl/wp-content/uploads/2026/03/cropped-cropped-Afbeelding_156-removebg-preview-1.png" width="500" height="217" alt="Cupidoor" loading="lazy">
+  <p class="ft-naam">Cupidoor</p>
   <p>Kluizerdijk 81, 5556 XS Valkenswaard<br>KvK 99539349</p>
   <p><a href="tel:+31643978138">06 43 97 81 38</a><br><a href="mailto:info@cupidoor.nl">info@cupidoor.nl</a></p>
   <p><a href="https://www.instagram.com/cupidoor_/">Instagram</a><br><a href="#top">Privacyverklaring</a></p>
@@ -388,7 +384,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
  kh.querySelectorAll('button[data-situatie],button[data-bediening]').forEach(function(b){b.addEventListener('click',function(){
   var n=b.dataset.situatie?'situatie':'bediening';zet(n,b.dataset[n]);
   b.parentNode.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');});});
- document.querySelectorAll('.deur a[data-product]').forEach(function(a){a.addEventListener('click',function(){zet('product',a.dataset.product);});});
+ document.querySelectorAll('.deuren a[data-product]').forEach(function(a){a.addEventListener('click',function(){zet('product',a.dataset.product);});});
 })();
 </script>
 <nav class="np-mbar" aria-label="Snel contact"><a class="np-t" href="tel:+31643978138">Bellen</a><a class="np-o" href="#offerte">Offerte</a></nav><script>document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var m=f.querySelector('.np-formmelding');if(!m){m=document.createElement('p');m.className='np-formmelding';m.setAttribute('role','status');m.textContent='Dit is een ontwerpvoorstel: het formulier verstuurt nog niets.';f.appendChild(m);}});});</script></body></html>
