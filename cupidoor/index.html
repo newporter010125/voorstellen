@@ -50,12 +50,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .hd-tel{font-weight:700;text-decoration:none;color:var(--inkt)}
 
 /* hero: zijn eigen deur, schermbreed rechts */
-.hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);background:var(--nacht);color:var(--op-nacht);min-height:min(640px,calc(100svh - 108px))}
-.hero-tekst{align-self:center;padding:var(--s6) var(--s5) var(--s6) max(var(--gut),calc((100% - var(--max)) / 2 + var(--gut)))}
+.hero{display:grid;grid-template-columns:minmax(var(--gut),1fr) minmax(0,520px) minmax(0,664px) minmax(0,1fr);background:var(--nacht);color:var(--op-nacht);min-height:min(640px,calc(100svh - 108px))}
+.hero-tekst{grid-column:2;align-self:center;padding:var(--s6) var(--s5) var(--s6) 0}
 .hero h1{color:var(--op-nacht)}
 .hero-zin{margin-top:var(--s3);font-size:1.25rem;line-height:1.5;color:var(--op-nacht-zacht);max-width:34ch}
 .hero-acties{margin-top:var(--s5);display:flex;flex-wrap:wrap;gap:12px}
-.hero-foto{margin:0;position:relative;min-height:100%}
+.hero-foto{grid-column:3 / 5;margin:0;position:relative;min-height:100%}
 .hero-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;background:var(--nacht-2)}
 
 /* keuzehulp: grote eigen foto's */
@@ -159,8 +159,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 @media (max-width:1020px){
  .hd-nav{display:none}
  .hero{grid-template-columns:minmax(0,1fr)}
- .hero-foto{order:-1;min-height:0;aspect-ratio:16/10}
- .hero-tekst{padding:var(--s5) var(--gut) var(--s5)}
+ .hero-foto{grid-column:1;order:-1;min-height:0;aspect-ratio:16/10}
+ .hero-tekst{grid-column:1;padding:var(--s5) var(--gut) var(--s5)}
  .kies{grid-template-columns:repeat(2,minmax(0,1fr))}
  .deuren-kop,.garage,.offerte-in{grid-template-columns:minmax(0,1fr);gap:var(--s4)}
  .zo-lijst{grid-template-columns:repeat(2,minmax(0,1fr))}
