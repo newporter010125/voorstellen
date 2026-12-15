@@ -551,3 +551,39 @@ a.reg-rij:hover .reg-ga{text-decoration:underline;text-underline-offset:4px}
  .bento-sec{padding:80px 0}
 }
 @media (prefers-reduced-motion:reduce){.bt img{transition:none}}
+
+/* ===== hun Shopify-menu, sluitingsdagen, actiepakket (15-12) ===== */
+.sluit{background:var(--blauw-l);color:var(--blauw-d);text-align:center;font-size:14.5px;font-weight:600;padding:9px 16px}
+.hd nav{align-items:center}
+.mm-knop{display:inline-flex;align-items:center;gap:4px;background:none;border:0;padding:6px 0;font:600 15.5px var(--bf);color:var(--ink);cursor:pointer}
+.mm-knop .ic{width:16px;height:16px;transition:transform .2s}
+.mm-knop[aria-expanded=true]{color:var(--blauw)}.mm-knop[aria-expanded=true] .ic{transform:rotate(180deg)}
+.mega{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 30px 50px -30px rgba(15,27,51,.35);max-height:calc(100svh - 140px);overflow-y:auto}
+.mega.open{display:block}
+.mega-in{display:grid;grid-template-columns:repeat(5,1fr);gap:30px 28px;padding:34px 0 40px}
+.mega h4{font:700 1rem var(--hf);color:var(--ink);margin:0 0 10px}
+.mega ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mega a{text-decoration:none;color:var(--muted);font-size:15px}.mega a:hover{color:var(--blauw);text-decoration:underline}
+.lade-kop{margin:14px 0 2px;font:700 .95rem var(--hf);color:var(--muted)}
+.lade details{border-bottom:1px solid var(--line)}
+.lade summary{list-style:none;display:flex;justify-content:space-between;padding:13px 0;font:600 1.08rem var(--hf);color:var(--ink);cursor:pointer}
+.lade summary::-webkit-details-marker{display:none}
+.lade summary::after{content:"+";color:var(--rood);font-weight:700}
+.lade details[open] summary::after{content:"−"}
+.lade details ul{list-style:none;margin:0 0 12px;padding:0 0 0 12px;display:grid;gap:8px}
+.lade details a{text-decoration:none;color:var(--text)}
+
+.actie{padding:110px 0;background:#fff}
+.actie-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.actie-foto{margin:0;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--grijs)}
+.actie-foto img{width:100%;height:100%;object-fit:cover}
+.actie-prijs{display:inline-block;background:var(--rood);color:#fff;font:700 1.05rem var(--hf);padding:8px 14px;border-radius:6px;margin:0 0 18px}
+.actie-keuze{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.actie-keuze a{padding:9px 15px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:600;color:var(--ink)}
+.actie-keuze a:hover{border-color:var(--blauw);color:var(--blauw)}
+.bento-sec{background:var(--grijs)}
+@media (max-width:1060px){.mega{display:none!important}.mm{display:none}.actie-in{grid-template-columns:1fr;gap:40px}.actie-foto{max-width:480px;aspect-ratio:4/3}}
+@media (max-width:680px){.sluit{font-size:13.5px}.actie{padding:80px 0}}
+.hd .mega-in{display:grid;grid-template-columns:repeat(5,1fr);align-items:start;min-height:0;gap:30px 28px}
+.mega li{line-height:1.35}
+.hero3-in{min-height:min(700px,calc(100svh - 155px))}
