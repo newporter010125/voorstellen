@@ -587,3 +587,80 @@ a.reg-rij:hover .reg-ga{text-decoration:underline;text-underline-offset:4px}
 .hd .mega-in{display:grid;grid-template-columns:repeat(5,1fr);align-items:start;min-height:0;gap:30px 28px}
 .mega li{line-height:1.35}
 .hero3-in{min-height:min(700px,calc(100svh - 155px))}
+
+/* ===== nieuwe huisstijl Borduurhuis (Shopify, dec 2026): grijs #5b5b5b, limegroen #b0cb1f, lichtgrijs #eff0f5, marine #0e1b4d; Archivo + Questrial ===== */
+@font-face{font-family:'Archivo';font-weight:500;font-display:swap;src:url(../assets/fonts/archivo-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Archivo';font-weight:600;font-display:swap;src:url(../assets/fonts/archivo-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Archivo';font-weight:700;font-display:swap;src:url(../assets/fonts/archivo-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Questrial';font-weight:400;font-display:swap;src:url(../assets/fonts/questrial-latin-400-normal.woff2) format('woff2')}
+:root{
+ --grijs-m:#5b5b5b;--lime:#b0cb1f;--lime-h:#c3dc35;--lime-d:#5f700a;--marine:#0e1b4d;--houtskool:#2e2e30;
+ --blauw:#0e1b4d;--blauw-d:#5b5b5b;--blauw-l:#eff0f5;--grijs:#eff0f5;
+ --rood:#b0cb1f;--rood-h:#c3dc35;--ink:#2b2b2d;--text:#4a4a4d;--muted:#6e6e72;--line:#e1e2e8;
+ --hf:'Archivo',system-ui,sans-serif;--bf:'Questrial',system-ui,sans-serif}
+body{font-size:17.5px}
+h1,h2,h3{font-weight:700}
+:focus-visible{outline-color:var(--lime-d)}
+/* knoppen: limegroen met donkere tekst, zoals hun accent */
+.btn-rood{background:var(--lime);color:#1d2108}.btn-rood:hover{background:var(--lime-h);color:#1d2108}
+.btn-lijn .ic{color:var(--lime-d)}
+.btn-lijn:hover{border-color:var(--grijs-m);color:var(--ink)}
+/* groene tekstaccenten donkerder voor leesbaarheid */
+.tlink,.route,.reg-ga,.pijl{color:var(--lime-d)}
+.tlink:hover{color:#3f4b05}
+.cinfo .ic,.uren p .ic,.hang p .ic{color:var(--lime-d)}
+.lijst li::before{background-color:#eef3d2}
+.items li::before{background:var(--lime)}
+/* kop zoals hun winkel: groene balk, donkergrijze header met wit logo */
+.sluit{background:var(--lime);color:#2b3105}
+.hd{background:var(--grijs-m);border-bottom:0;backdrop-filter:none}
+.hd-logo img{height:34px}
+.hd nav,.mm-knop{color:#fff}
+.hd nav a:hover,.hd nav a[aria-current=page],.mm-knop[aria-expanded=true]{color:#fff;text-decoration:underline solid var(--lime) 2px;text-underline-offset:8px}
+.hd-tel{color:#fff}
+.hd-tel .ic{color:var(--lime)}
+.menu-knop{background:transparent;border-color:rgba(255,255,255,.35);color:#fff}
+.lade .menu-knop{color:var(--ink);border-color:var(--line)}
+.lade-top b{color:var(--ink)}
+.lade summary::after,.lade a.l[aria-current=page]{color:var(--lime-d)}
+@media (max-width:1060px){.hd-tel{border-color:rgba(255,255,255,.35)}}
+@media (max-width:680px){.hd-logo img{height:26px}}
+.mega{border-top:3px solid var(--lime)}
+.mega a:hover{color:var(--ink)}
+/* hero: houtskool-waas in plaats van blauw */
+.hero3{background:var(--houtskool)}
+.hero3-foto::after{background:linear-gradient(90deg,rgba(30,30,32,.94) 0%,rgba(40,40,42,.84) 38%,rgba(40,40,42,.3) 72%,rgba(40,40,42,.05) 100%)}
+@media (max-width:680px){.hero3-foto::after{background:linear-gradient(180deg,rgba(30,30,32,.86),rgba(30,30,32,.93))}}
+.hero3-sub::before{background:var(--lime)}
+.hero3-vink .ic{background:var(--lime);color:#1d2108}
+.hero3-keuze a{background:rgba(20,20,22,.45)}
+.hero3-keuze a:hover{background:var(--lime);color:#1d2108;border-color:var(--lime)}
+.hero3-kaart .tb-ic,.trustbar .tb-ic{background:#eef3d2;color:var(--lime-d)}
+/* fotogrid */
+.bt{background:var(--houtskool)}
+.bt-donker{background:var(--grijs-m)}.bt-blauw{background:var(--marine)}
+.bt-link{text-decoration-color:var(--lime)}
+.bt:has(img)::after{background:linear-gradient(180deg,transparent 30%,rgba(25,25,27,.88))}
+/* actie */
+.actie-prijs{background:var(--lime);color:#1d2108}
+.actie-keuze a:hover{border-color:var(--lime-d);color:var(--ink)}
+/* werkwijzeband marine, zoals hun donkere kleurschema */
+.band{background:var(--marine)}
+.band-stappen li::before{color:var(--lime)}
+/* verhaal en contact */
+.tijd .j{color:var(--lime-d)}
+.bezoek .cinfo a,.cinfo a{color:var(--ink)}
+.uren dd{color:var(--ink)}
+.bezoek{background:var(--grijs)}
+.uren,.uren dl div{border-color:#d6d8e0}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--grijs-m)}
+.form-ok .vink svg{color:var(--lime-d)}.form-ok .vink{background:#eef3d2}
+.form .fout{color:#b3261e}.form .ongeldig input,.form .ongeldig textarea{border-color:#b3261e}
+/* subpagina's en footer */
+.kruimel a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--lime);text-underline-offset:4px}
+.cat-nav a:hover{border-color:var(--grijs-m);color:var(--ink)}
+.chips li,.tags li{background:#eef3d2;color:#3f4b05}
+.ft{background:var(--grijs-m)}
+.ft-logo{height:30px}
+.ft a:hover{color:var(--lime)}
+.mbar .t{color:var(--ink)}.mbar .t .ic{color:var(--lime-d)}.mbar .o{background:var(--lime);color:#1d2108}
