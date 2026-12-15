@@ -663,7 +663,20 @@ html:not(.oud) .bt-blauw h3,html:not(.oud) .bt-blauw p,html:not(.oud) .bt-blauw 
 html:not(.oud) .bt-blauw .bt-link{text-decoration-color:#1d2108}
 html:not(.oud) .bt-blauw .tb-ic{background:rgba(0,0,0,.1);color:#1d2108}
 html:not(.oud) .actie-foto{background:#fff}
-html:not(.oud) .actie-foto img{object-fit:contain}
+html:not(.oud) .actie-foto img{object-fit:contain}/* donker = hun grijs #5b5b5b; achtergrondvlakken licht #eff0f5 */
+html:not(.oud){--houtskool:#5b5b5b}
+html:not(.oud) .hero3{background:#5b5b5b}
+html:not(.oud) .hero3-foto::after{background:linear-gradient(90deg,rgba(78,78,80,.96) 0%,rgba(85,85,87,.88) 40%,rgba(91,91,91,.35) 74%,rgba(91,91,91,.08) 100%)}@media (max-width:680px){
+html:not(.oud) .hero3-foto::after{background:linear-gradient(180deg,rgba(78,78,80,.9),rgba(78,78,80,.95))}}
+html:not(.oud) .hero3-keuze a{background:rgba(60,60,62,.45)}
+html:not(.oud) .band{background:var(--grijs);color:var(--text)}
+html:not(.oud) .band h2,html:not(.oud) .band-stappen b{color:var(--ink)}
+html:not(.oud) .band-stappen li,html:not(.oud) .band-stappen li:last-child{border-color:#d6d8e0}
+html:not(.oud) .band-stappen li::before{color:var(--lime-d)}
+html:not(.oud) .bt{background:var(--grijs-m)}
+html:not(.oud) .bt-donker{background:#4a4a4c}
+html:not(.oud) .bt:has(img)::after{background:linear-gradient(180deg,transparent 30%,rgba(60,60,62,.9))}
+html:not(.oud) .verhaal2{background:#fff}
 
 .np{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
 .np-stijl a{color:#fff;opacity:.6;margin-left:6px;text-decoration:none;border-bottom:1px solid transparent}
