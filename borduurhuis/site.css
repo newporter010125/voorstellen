@@ -662,6 +662,8 @@ html:not(.oud) .bt-blauw{background:var(--lime);color:#1d2108}
 html:not(.oud) .bt-blauw h3,html:not(.oud) .bt-blauw p,html:not(.oud) .bt-blauw .bt-link{color:#1d2108}
 html:not(.oud) .bt-blauw .bt-link{text-decoration-color:#1d2108}
 html:not(.oud) .bt-blauw .tb-ic{background:rgba(0,0,0,.1);color:#1d2108}
+html:not(.oud) .actie-foto{background:#fff}
+html:not(.oud) .actie-foto img{object-fit:contain}
 
 .np{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
 .np-stijl a{color:#fff;opacity:.6;margin-left:6px;text-decoration:none;border-bottom:1px solid transparent}
