@@ -1,0 +1,45 @@
+name: Bezoekersteller op elke pagina
+# Vangnet: zet assets/teller.js op elke voorbeeldpagina die hem nog niet heeft.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: teller
+jobs:
+  teller:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Teller aanvullen
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          T = '<script src="/assets/teller.js" defer></script>'
+          for f in Path(".").rglob("*.html"):
+              if len(f.parts) == 1 or ".git" in f.parts:
+                  continue
+              s = f.read_bytes().decode("utf-8")
+              if T in s or 'http-equiv="refresh"' in s:
+                  continue
+              i = s.rfind("</body>")
+              f.write_bytes((s + T if i < 0 else s[:i] + T + s[i:]).encode("utf-8"))
+              print("aangevuld:", f)
+          PY
+      - name: Opslaan en opnieuw publiceren
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "Alles heeft de teller."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Bezoekersteller aangevuld"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+          # een push door een Action start GitHub Pages niet vanzelf
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
