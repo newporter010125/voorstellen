@@ -1,0 +1,387 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Bouwbedrijf in Heerenveen | Constructabouw</title><meta name="description" content="Constructabouw uit Heerenveen: verbouw, nieuwbouw, renovatie en onderhoud voor particulieren en bedrijven. BouwGarant, VCA en Bouwend Nederland."><style>/* newporter: richting=standaard · klus=Bouwbedrijf in Heerenveen · hero=achtergrondfoto · signature=eigen kleuren en foto's van hun site */
+/* kritiek: standaard-layout */
+/* afwijking R-eyebrow: slogan boven de h1 hoort bij de standaard-layout */
+/* afwijking R5: USP- en stappenblokken met iconen horen bij de CRO-opbouw van de standaard-layout */
+@font-face{font-family:'Schibsted Grotesk';font-weight:400;font-display:swap;src:url(../assets/fonts/schibsted-grotesk-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-weight:600;font-display:swap;src:url(../assets/fonts/schibsted-grotesk-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-weight:800;font-display:swap;src:url(../assets/fonts/schibsted-grotesk-latin-800-normal.woff2) format('woff2')}
+:root{
+ /* rood en zwart uit hun logo */
+ --nacht:#1d1d1f; --nacht-2:#2b2b2c; --nacht-3:#363638; --lijn-donker:#434345; --op-nacht:#ffffff; --op-nacht-zacht:#b4bdc6;
+ --merk:#c0001c; --merk-d:#960016; --op-merk:#ffffff; --merk-licht:#f9e6e8;
+ --cta:#c0001c; --slogan:#e38c99; --cta-h:#cd3349; --op-cta:#ffffff;
+ --papier:#ffffff; --tint:#faf4f4; --lijn:#dce2e8; --inkt:#111111; --tekst:#30343a; --gedempt:#5e656d;
+ --scrim:rgba(29,29,31,0.86); --scrim-0:rgba(29,29,31,0); --sluier-1:rgba(29,29,31,0.92); --sluier-2:rgba(29,29,31,0.82); --sluier-3:rgba(29,29,31,0.45);
+ --schaduw:0 18px 40px -18px rgba(17,17,17,.35); --wa:#25d366; --op-wa:#ffffff;
+ --font:'Schibsted Grotesk',system-ui,sans-serif;
+ --np-cta:var(--cta); --np-op-cta:var(--op-cta); --np-ink:var(--inkt); --np-r:6px;
+ --r:6px; --r-groot:10px; --max:1280px; --gut:clamp(18px,4vw,48px);
+ --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:72px; --s7:104px;
+ --t-hero:clamp(2.2rem,1.2rem + 2.6vw,3.5rem); --t-h2:clamp(1.9rem,1.2rem + 2vw,2.9rem); --t-h3:1.25rem; --t-body:1.0625rem; --t-klein:.9375rem;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);font-size:var(--t-body);line-height:1.65;color:var(--tekst);background:var(--papier)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--font);color:var(--inkt);margin:0;overflow-wrap:break-word;min-width:0}
+h1{font-size:var(--t-hero);font-weight:800;line-height:1.02;letter-spacing:-.03em}
+h2{font-size:var(--t-h2);font-weight:800;line-height:1.08;letter-spacing:-.025em}
+h3{font-size:var(--t-h3);font-weight:800;line-height:1.25;letter-spacing:-.01em}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.ic{width:1.15em;height:1.15em;flex:none}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--cta);outline-offset:3px}
+
+/* knoppen */
+.knop{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 var(--s3);border-radius:var(--r);text-decoration:none;white-space:nowrap;border:2px solid transparent;cursor:pointer;font:600 1.0625rem/1 var(--font);transition:background-color .15s,color .15s,border-color .15s,transform .15s}
+.knop-cta{background:var(--cta);color:var(--op-cta)}
+.knop-cta:hover{background:var(--cta-h)}
+.knop-lijn{border-color:var(--op-nacht-zacht);color:var(--op-nacht)}
+.knop-lijn:hover{border-color:var(--op-nacht);background:var(--nacht-3)}
+.knop-rand{border-color:var(--inkt);color:var(--inkt)}
+.knop-rand:hover{background:var(--inkt);color:var(--op-nacht)}
+.knop:hover .ic{transform:translateX(2px)}
+.knop .ic{transition:transform .15s}
+.knop:active{transform:translateY(1px)}
+.knoppen{display:flex;flex-wrap:wrap;gap:12px}
+
+/* koppen met tekst ernaast */
+.kop-rij{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--s3) var(--s6);align-items:end;margin-bottom:var(--s5)}
+.kop-rij h2{max-width:18ch}
+.kop-rij p{color:var(--gedempt);max-width:52ch}
+.kop-licht h2{color:var(--op-nacht)}
+.kop-licht p{color:var(--op-nacht-zacht)}
+
+/* vinken */
+.vinken{display:grid;grid-template-columns:repeat(2,minmax(0,max-content));gap:10px var(--s4)}
+.vinken li{display:flex;align-items:center;gap:10px;font-weight:600}
+.vinken .ic{color:var(--slogan);width:1.05em;height:1.05em}
+.vinken-donker{grid-template-columns:minmax(0,1fr);gap:10px}
+.vinken-donker .ic{color:var(--merk)}
+
+/* header */
+.hd{background:var(--papier);position:sticky;top:0;z-index:50;box-shadow:0 1px 0 var(--lijn)}
+.hd-in{display:flex;align-items:center;gap:var(--s4);min-height:78px}
+.hd-logo img{height:48px;width:auto}
+.hd-nav{display:flex;gap:var(--s3);margin-left:auto}
+.hd-nav a{text-decoration:none;font-weight:600;font-size:var(--t-klein);color:var(--tekst)}
+.hd-nav a:hover{color:var(--merk)}
+.hd-tel{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;color:var(--inkt)}
+.hd-tel .ic{color:var(--merk)}
+.hd-knop{min-height:46px}
+
+/* hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-columns:minmax(var(--gut),1fr) minmax(0,640px) minmax(0,544px) minmax(0,1fr);background:var(--nacht);color:var(--op-nacht);min-height:min(680px,calc(100svh - 110px))}
+.hero-tekst{position:relative;z-index:2;grid-column:2;align-self:center;padding:var(--s4) var(--s5) var(--s4) 0}
+.hero-slogan{color:var(--slogan);font-weight:600;font-size:1.05rem;margin-bottom:var(--s2)}
+.hero h1{color:var(--op-nacht)}
+.hero-zin{margin-top:var(--s3);font-size:1.15rem;line-height:1.55;color:var(--op-nacht-zacht);max-width:44ch}
+.hero .vinken{margin-top:var(--s3)}
+.hero .vinken li{color:var(--op-nacht);font-weight:500}
+.hero-acties{margin-top:var(--s3);display:flex;flex-wrap:wrap;gap:12px}
+.hero-snel{margin-top:var(--s3);padding-top:var(--s2);border-top:1px solid var(--lijn-donker)}
+.hero-snel p{font-weight:600;font-size:var(--t-klein);color:var(--op-nacht-zacht)}
+.hero-snel ul{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
+.hero-snel a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--lijn-donker);border-radius:999px;text-decoration:none;font-size:var(--t-klein);font-weight:500;color:var(--op-nacht);background:var(--nacht-2)}
+.hero-snel a:hover{border-color:var(--cta);color:var(--cta)}
+.hero-achtergrond{position:absolute;inset:0;z-index:0}
+.hero-achtergrond img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;background:var(--nacht-2)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--sluier-1) 0%,var(--sluier-2) 38%,var(--sluier-3) 58%,var(--scrim-0) 82%)}
+.hero-kaart{position:absolute;z-index:2;right:max(var(--gut),calc((100% - var(--max)) / 2 + var(--gut)));bottom:var(--s4);display:flex;gap:14px;align-items:center;padding:16px 20px;background:var(--papier);color:var(--tekst);border-radius:var(--r-groot);box-shadow:var(--schaduw);font-size:var(--t-klein);line-height:1.4}
+.hero-kaart .ic{width:34px;height:34px;padding:7px;border-radius:50%;background:var(--merk-licht);color:var(--merk)}
+.hero-kaart b{color:var(--inkt)}
+.hero-kaart a{font-weight:800;font-size:1.15rem;color:var(--inkt);text-decoration:none}
+
+/* whatsapp, zoals op zijn huidige site */
+.wa-knop{position:fixed;right:20px;bottom:20px;z-index:65;display:flex;align-items:center;gap:10px;text-decoration:none}
+.wa-knop .ic{width:60px;height:60px;padding:14px;border-radius:50%;background:var(--wa);color:var(--op-wa);box-shadow:var(--schaduw)}
+.wa-label{padding:6px 10px;border-radius:var(--r);background:var(--papier);color:var(--inkt);font-weight:600;font-size:var(--t-klein);box-shadow:var(--schaduw)}
+.wa-knop:hover .ic{transform:scale(1.05)}
+.wa-knop .ic{transition:transform .15s}
+
+/* usp-strook */
+.usp{background:var(--papier);border-bottom:1px solid var(--lijn)}
+.usp-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.usp-in div{display:flex;align-items:center;gap:14px;padding:var(--s3) var(--s3) var(--s3) 0}
+.usp-in div + div{padding-left:var(--s3);border-left:1px solid var(--lijn)}
+.usp .ic{width:44px;height:44px;padding:10px;border-radius:50%;background:var(--merk-licht);color:var(--merk)}
+.usp p{font-size:var(--t-klein);line-height:1.35;color:var(--gedempt)}
+.usp b{display:block;font-size:1.05rem;color:var(--inkt)}
+
+/* diensten */
+.diensten{padding:var(--s7) 0}
+.tegels{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(2,minmax(260px,auto));gap:var(--s2)}
+.tegel{position:relative;display:flex;align-items:flex-end;overflow:hidden;border-radius:var(--r-groot);text-decoration:none;background:var(--nacht-2);color:var(--op-nacht);min-height:260px}
+.tegel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.tegel:hover img{transform:scale(1.03)}
+.tegel::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(var(--scrim-0),var(--scrim))}
+.tegel-groot{grid-row:span 2}
+.tegel-tekst{position:relative;z-index:1;display:grid;gap:6px;padding:var(--s3)}
+.tegel-tekst b{font-size:1.45rem;font-weight:800;line-height:1.15}
+.tegel-tekst > span{color:var(--op-nacht-zacht);font-size:var(--t-klein);line-height:1.45;max-width:38ch}
+.tegel-groot .tegel-tekst b{font-size:2rem}
+.tegel-link{display:inline-flex !important;align-items:center;gap:8px;margin-top:8px;color:var(--slogan) !important;font-weight:600}
+.tegel-vlak,.tegel-blauw{flex-direction:column;align-items:flex-start;justify-content:space-between}
+.tegel-vlak::after,.tegel-blauw::after{display:none}
+.tegel-blauw{background:var(--merk)}
+.tegel-blauw .tegel-tekst > span{color:var(--op-merk)}
+.tegel-ic{position:relative;z-index:1;width:52px;height:52px;margin:var(--s3) 0 0 var(--s3);padding:12px;border-radius:50%;background:var(--nacht-3);color:var(--slogan)}
+.tegel-blauw .tegel-ic{background:var(--merk-d);color:var(--op-merk)}
+.tegel-vlak:hover,.tegel-blauw:hover{box-shadow:inset 0 0 0 2px var(--cta)}
+
+/* waarom */
+.waarom{background:var(--nacht);color:var(--op-nacht);padding:var(--s7) 0}
+.waarom-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s4)}
+.waarom-item{padding-top:var(--s3);border-top:2px solid var(--lijn-donker)}
+.waarom-item .ic{width:48px;height:48px;padding:11px;border-radius:var(--r);background:var(--nacht-3);color:var(--slogan);margin-bottom:var(--s2)}
+.waarom-item h3{color:var(--op-nacht)}
+.waarom-item p{margin-top:8px;color:var(--op-nacht-zacht);font-size:var(--t-klein)}
+
+/* cijfers */
+.cijfers{background:var(--merk);color:var(--op-merk)}
+.cijfers-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.cijfers-in div{padding:var(--s5) var(--s3);text-align:center}
+.cijfers-in div + div{border-left:1px solid var(--merk-d)}
+.cijfers b{display:block;font-size:clamp(2.6rem,1.6rem + 2.6vw,4rem);font-weight:800;line-height:1;letter-spacing:-.03em}
+.cijfers span{display:block;margin-top:8px;font-weight:600}
+
+@media (min-width:1101px){.cijfers-in.n3,.stappen.n3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* over */
+.over{padding:var(--s7) 0}
+.over-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s6);align-items:center}
+.over-fotos{position:relative;padding:0 var(--s6) var(--s6) 0}
+.over-foto-1{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r-groot);background:var(--tint)}
+.over-foto-2{position:absolute;right:0;bottom:0;width:48%;aspect-ratio:1/1;object-fit:cover;border-radius:var(--r-groot);border:8px solid var(--papier);background:var(--tint);box-shadow:var(--schaduw)}
+.over-tekst{display:grid;gap:var(--s2);align-content:start}
+.over-tekst h2{max-width:16ch;margin-bottom:8px}
+.over-tekst .vinken{margin:8px 0 var(--s2)}
+
+/* werkwijze */
+.werkwijze{background:var(--tint);padding:var(--s7) 0}
+.stappen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s3);counter-reset:stap;position:relative}
+.stappen::before{content:"";position:absolute;left:12%;right:12%;top:44px;border-top:2px dashed var(--lijn)}
+.stappen li{position:relative;counter-increment:stap;background:var(--papier);border-radius:var(--r-groot);padding:var(--s4) var(--s3) var(--s3);text-align:center}
+.stap-ic{position:relative;display:grid;place-items:center;width:64px;height:64px;margin:-4px auto var(--s2);border-radius:50%;background:var(--merk);color:var(--op-merk)}
+.stap-ic .ic{width:28px;height:28px}
+.stap-ic::after{content:counter(stap);position:absolute;top:-6px;right:-6px;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--cta);color:var(--op-cta);font-size:.85rem;font-weight:800}
+.stappen p{margin-top:8px;font-size:var(--t-klein);color:var(--gedempt)}
+
+/* storing */
+.storing{padding:var(--s7) 0}
+.storing-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:var(--s6);align-items:center}
+.storing-links h2{max-width:16ch}
+.storing-links > p{margin-top:var(--s2);max-width:50ch}
+.storing-lijst{margin-top:var(--s3);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.storing-lijst li{padding:14px 16px;border-radius:var(--r);background:var(--tint);font-weight:600;color:var(--inkt);font-size:var(--t-klein);line-height:1.4}
+.storing-nummer{margin-top:var(--s4);display:inline-flex;align-items:center;gap:14px;font-size:clamp(2rem,1.2rem + 2.4vw,3.2rem);font-weight:800;letter-spacing:-.02em;color:var(--merk);text-decoration:none}
+.storing-nummer:hover{color:var(--merk-d)}
+.storing-nummer .ic{width:.9em;height:.9em}
+.storing-kaart{background:var(--nacht);color:var(--op-nacht);border-radius:var(--r-groot);padding:var(--s5);display:grid;gap:var(--s2)}
+.storing-kaart h3{color:var(--op-nacht);font-size:1.5rem}
+.storing-kaart p{color:var(--op-nacht-zacht)}
+.storing-kaart .vinken li{color:var(--op-nacht);font-weight:500}
+.storing-kaart .vinken .ic{color:var(--slogan)}
+.storing-kaart .knop{justify-self:start;margin-top:8px}
+
+/* projecten */
+.projecten{padding:0 0 var(--s7)}
+.galerij{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:240px;gap:var(--s2)}
+.galerij li{position:relative;overflow:hidden;border-radius:var(--r-groot);background:var(--tint)}
+.galerij .g-groot{grid-column:span 2;grid-row:span 2}
+.galerij img{width:100%;height:100%;object-fit:cover}
+.galerij span{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:var(--r);background:var(--papier);color:var(--inkt);font-size:var(--t-klein);font-weight:600}
+
+/* offerte */
+.offerte{background:var(--tint);padding:var(--s7) 0}
+.offerte-in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:var(--s4);align-items:start}
+.offerte-form{scroll-margin-top:96px;background:var(--papier);border-radius:var(--r-groot);padding:var(--s5);box-shadow:var(--schaduw)}
+.offerte-sub{margin-top:8px;color:var(--gedempt)}
+.form{margin-top:var(--s4);display:grid;gap:var(--s3)}
+.form fieldset{border:0;margin:0;padding:0;min-width:0}
+/* keuzehulp */
+.kh-top{display:flex;justify-content:flex-end}
+.kh-teller{padding:6px 14px;border-radius:999px;background:var(--tint);color:var(--gedempt);font-size:var(--t-klein);font-weight:600}
+.kh-teller b{font-weight:600}
+.kh-balk{height:8px;border-radius:999px;background:var(--tint);overflow:hidden;margin-top:-8px}
+.kh-balk span{display:block;height:100%;width:100%;border-radius:999px;background:var(--merk);transform-origin:left;transition:transform .3s}
+.kh-gekozen{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.kh-gekozen:empty{display:none}
+.kh-chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border:1px solid var(--merk);border-radius:999px;background:var(--merk-licht);color:var(--merk-d);font:700 var(--t-klein)/1 var(--font);cursor:pointer}
+.kh-chip::before{content:"\2713"}
+.kh-wijzig{border:0;background:none;padding:4px;color:var(--gedempt);font:600 var(--t-klein)/1 var(--font);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.kh-stap{display:grid;gap:var(--s2)}
+.kh-js .kh-stap[hidden]{display:none}
+.kh-vraag{padding:0;font-size:clamp(1.4rem,1.1rem + 1vw,1.9rem);font-weight:800;line-height:1.15;color:var(--merk-d);letter-spacing:-.01em;outline:none}
+.kh-hint{color:var(--gedempt);margin-top:-6px}
+.kh-opties{display:grid;gap:12px}
+.kh-kaarten{grid-template-columns:repeat(3,minmax(0,1fr))}
+.kh-knoppen{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+.kh-optie{position:relative;display:flex;flex-direction:column;cursor:pointer;border:2px solid var(--lijn);border-radius:var(--r-groot);background:var(--papier);transition:border-color .15s,box-shadow .15s}
+.kh-optie:hover{border-color:var(--merk)}
+.kh-optie input{position:absolute;opacity:0;width:1px;height:1px}
+.kh-beeld{display:grid;place-items:center;margin:10px 10px 0;height:108px;border-radius:var(--r);background:var(--merk-licht);color:var(--merk)}
+.kh-beeld .ic{width:58px;height:58px}
+.kh-rondje{position:absolute;top:18px;right:18px;width:26px;height:26px;border-radius:50%;border:2px solid var(--lijn);background:var(--papier)}
+.kh-label{display:grid;gap:2px;padding:14px 16px 16px;font-weight:800;font-size:1.1rem;line-height:1.25;color:var(--inkt)}
+.kh-sub{font-weight:500;font-size:var(--t-klein);color:var(--gedempt)}
+.kh-knoppen .kh-label{text-align:center;padding:18px 16px}
+.kh-knoppen .kh-rondje{display:none}
+.kh-lijst .kh-optie{flex-direction:row;align-items:center}
+.kh-lijst .kh-rondje{position:static;flex:none;margin-left:18px}
+.kh-lijst .kh-label{padding:18px 16px}
+.kh-optie:has(input:checked){border-color:var(--merk);box-shadow:0 0 0 3px var(--merk-licht)}
+.kh-optie:has(input:checked) .kh-rondje{border-color:var(--merk);background:radial-gradient(circle,var(--merk) 0 45%,var(--papier) 50%)}
+.kh-optie:has(input:focus-visible){outline:3px solid var(--cta);outline-offset:2px}
+.kh-terug{justify-self:start;display:inline-flex;align-items:center;gap:8px;border:0;background:none;padding:6px 0;color:var(--gedempt);font:700 1rem/1 var(--font);cursor:pointer}
+.kh-terug[hidden]{display:none}
+.kh-terug:hover{color:var(--inkt)}
+.kh-gratis{display:flex;justify-content:center;align-items:center;gap:8px;color:var(--gedempt);font-weight:600;font-size:var(--t-klein)}
+.kh-gratis .ic{color:var(--merk)}
+.kh-verstuur .knop{width:100%;min-height:56px}
+.velden{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s2)}
+.velden .breed{grid-column:1 / -1}
+.velden label{display:grid;gap:6px;font-size:var(--t-klein);font-weight:700;color:var(--inkt)}
+.velden input,.velden textarea{font:inherit;font-weight:400;min-height:52px;padding:12px 14px;border:2px solid var(--lijn);border-radius:var(--r-groot);background:var(--tint);color:var(--tekst)}
+.velden input:focus,.velden textarea:focus{background:var(--papier);border-color:var(--merk)}
+.akkoord{display:flex;gap:10px;align-items:flex-start;font-size:var(--t-klein)}
+.akkoord input{margin-top:4px;width:18px;height:18px}
+.contactkaart{position:sticky;top:104px;background:var(--nacht);color:var(--op-nacht);border-radius:var(--r-groot);padding:var(--s4);display:grid;gap:4px}
+.contactkaart h3{color:var(--op-nacht);margin-bottom:12px}
+.ck-rij{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--lijn-donker);text-decoration:none;color:var(--op-nacht-zacht);font-size:var(--t-klein);line-height:1.45}
+.ck-rij .ic{width:38px;height:38px;padding:9px;border-radius:50%;background:var(--nacht-3);color:var(--slogan)}
+.ck-rij b{display:block;color:var(--op-nacht);font-size:1rem}
+a.ck-rij:hover b{color:var(--cta)}
+.ck-storing{margin-top:12px;display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:var(--r);background:var(--merk);color:var(--op-merk);font-weight:600;font-size:var(--t-klein)}
+
+/* seo-tekst */
+.seo{padding:var(--s7) 0}
+.seo-in h2{max-width:20ch}
+.seo-kolommen{margin-top:var(--s4);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s3) var(--s6)}
+.seo-kolommen h3{margin:var(--s3) 0 8px}
+.seo-kolommen h3:first-child{margin-top:0}
+.seo-kolommen p{color:var(--tekst);max-width:62ch}
+
+/* vragen */
+.vragen{background:var(--tint);padding:var(--s7) 0}
+.vragen-in{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:var(--s6);align-items:start}
+.vragen-intro{position:sticky;top:110px;display:grid;gap:var(--s2);justify-items:start}
+.vragen-intro p{color:var(--gedempt)}
+.vragen-lijst{display:grid;gap:10px}
+.vragen details{background:var(--papier);border-radius:var(--r);padding:0 var(--s3)}
+.vragen summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:var(--s3);padding:18px 0;font-weight:600;color:var(--inkt)}
+.vragen summary::-webkit-details-marker{display:none}
+.vragen summary::after{content:"+";display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--merk-licht);color:var(--merk);font-size:1.2rem;line-height:1}
+.vragen details[open] summary::after{content:"\2212"}
+.vragen details p{padding:0 0 18px;max-width:64ch;color:var(--tekst)}
+
+/* slot */
+.slot{background:var(--nacht);color:var(--op-nacht);padding:var(--s6) 0;border-top:4px solid var(--merk)}
+.slot-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s4)}
+.slot h2{color:var(--op-nacht)}
+.slot p{margin-top:12px;color:var(--op-nacht-zacht);max-width:52ch}
+
+/* footer */
+.ft{background:var(--nacht-2);color:var(--op-nacht-zacht);padding:var(--s6) 0 0;font-size:var(--t-klein)}
+.ft-in{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:var(--s5)}
+.ft-merk{display:grid;gap:12px;align-content:start}
+.ft-naam{font-size:1.6rem;font-weight:800;color:var(--op-nacht);letter-spacing:-.02em}
+.ft h3{color:var(--op-nacht);font-size:1rem;margin-bottom:14px}
+.ft li{padding:4px 0}
+.ft a{color:var(--op-nacht-zacht);text-decoration:none}
+.ft a:hover{color:var(--cta)}
+.ft-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s2);margin-top:var(--s5);padding-top:var(--s3);padding-bottom:var(--s3);border-top:1px solid var(--lijn-donker)}
+.ft-bot a{margin-left:var(--s3)}
+
+@media (max-width:1100px){
+ .hd-nav{display:none}
+ .hd-tel{margin-left:auto}
+ .hero{grid-template-columns:minmax(0,1fr)}
+ .hero::before{background:linear-gradient(180deg,var(--sluier-3) 0%,var(--sluier-2) 45%,var(--sluier-1) 100%)}
+ .hero-kaart{position:relative;right:auto;bottom:auto;grid-column:1;justify-self:start;margin:0 var(--gut) var(--s4)}
+ .hero-tekst{grid-column:1;padding:var(--s5) var(--gut)}
+ .usp-in{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .usp-in div:nth-child(3){padding-left:0;border-left:0}
+ .kop-rij,.over-in,.storing-in,.offerte-in,.vragen-in{grid-template-columns:minmax(0,1fr);gap:var(--s3)}
+ .tegels{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:none}
+ .tegel-groot{grid-column:1 / -1;grid-row:auto;min-height:380px}
+ .waarom-grid,.stappen{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stappen::before{display:none}
+ .contactkaart,.vragen-intro{position:static}
+ .ft-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+@media (max-width:640px){
+ .kh-kaarten{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .kh-beeld{height:84px}
+ .kh-beeld .ic{width:46px;height:46px}
+ .kh-rondje{top:16px;right:16px;width:22px;height:22px}
+ .kh-label{font-size:1rem;padding:12px}
+ .hd-in{gap:var(--s2);min-height:64px}
+ .hd-logo img{height:36px}
+ .hd-tel{font-size:.95rem}
+ .hd-knop{display:none}
+ .hero-tekst{padding-top:var(--s6)}
+ .hero-kaart{padding:12px 14px}
+ .wa-knop{bottom:84px;right:14px}
+ .wa-label{display:none}
+ .wa-knop .ic{width:52px;height:52px;padding:12px}
+ .vinken{grid-template-columns:minmax(0,1fr)}
+ .hero-acties .knop{flex:1 1 100%}
+ .usp-in{grid-template-columns:minmax(0,1fr)}
+ .usp-in div,.usp-in div + div{padding:14px 0;border-left:0;border-top:1px solid var(--lijn)}
+ .usp-in div:first-child{border-top:0}
+ .tegels,.waarom-grid,.stappen,.storing-lijst,.velden,.seo-kolommen{grid-template-columns:minmax(0,1fr)}
+ .tegel-groot{min-height:320px}
+ .cijfers-in{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cijfers-in div:nth-child(3){border-left:0}
+ .cijfers-in div:nth-child(n+3){border-top:1px solid var(--merk-d)}
+ .over-fotos{padding:0 var(--s4) var(--s4) 0}
+ .galerij{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:160px}
+ .offerte-form{padding:var(--s3)}
+ .storing-kaart{padding:var(--s3)}
+ .ft-in{grid-template-columns:minmax(0,1fr)}
+ .ft-bot a{margin:0 var(--s2) 0 0}
+}
+@media (prefers-reduced-motion:reduce){.kh-balk span,.kh-optie{transition:none}html{scroll-behavior:auto}.knop,.knop .ic,.tegel img{transition:none}.tegel:hover img{transform:none}.wa-knop .ic{transition:none}.knop:active{transform:none}}
+
+.logo-txt{font-weight:800;color:var(--merk);text-decoration:none;font-size:1.25rem;line-height:1.1}
+a:has(>.logo-txt){text-decoration:none}
+.storing-lijst a{color:inherit;font-weight:800;white-space:nowrap}
+
+/* 25-12-2026: smalle schermen, uit de review */
+.ck-rij span{min-width:0;overflow-wrap:anywhere}
+.kh-hint{margin-top:4px}
+@media (max-width:640px){.hero-acties .knop{white-space:normal;max-width:100%;text-align:center}.hd-logo{min-width:0}.hd-logo img{height:auto;max-height:36px;max-width:min(150px,42vw)}}
+
+/* --- vaste Newporter-onderdelen (generator/basis.py) --- */
+.np-balk{position:relative;z-index:60;background:#14181d;color:#e9edf1;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:7px 16px}
+.np-balk b{font-weight:700;color:#fff}
+.np-mbar{display:none}
+@media (max-width:760px){
+ .np-mbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid rgba(0,0,0,.12)}
+ .np-mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:var(--np-r,4px);font:600 16px/1 system-ui,sans-serif;text-decoration:none}
+ .np-mbar .np-t{border:2px solid var(--np-ink,#111);color:var(--np-ink,#111)}
+ .np-mbar .np-o{background:var(--np-cta,var(--cta,#111));color:var(--np-op-cta,var(--on-cta,#fff))}
+ .np-mbar a:focus-visible{outline:3px solid var(--np-ink,#111);outline-offset:2px}
+ body{padding-bottom:72px}
+}
+.np-formmelding{margin:12px 0 0;padding:12px 14px;border-radius:4px;background:#fff6d6;color:#3b3000;font:500 15px/1.4 system-ui,sans-serif}
+</style></head><body id="top"><div class="np-balk"><b>Ontwerpvoorstel door Newporter.</b> Dit is (nog) niet de live website van Bouwbedrijf Constructabouw B.V.</div><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-tel" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="2"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.4 7-12a7 7 0 0 0-14 0c0 5.6 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/></symbol><symbol id="i-schild" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-klok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol><symbol id="i-euro" viewBox="0 0 24 24"><path d="M18 6.5A7 7 0 1 0 18 17.5M4 10h10M4 14h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol><symbol id="i-moer" viewBox="0 0 24 24"><path d="m12 2.5 8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/></symbol><symbol id="i-sleutel" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L11 20a2.1 2.1 0 0 1-3-3l8.7-8.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-meter" viewBox="0 0 24 24"><path d="M3 17 17 3l4 4L7 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m7 13 2 2m1-5 2 2m1-5 2 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol><symbol id="i-gesprek" viewBox="0 0 24 24"><path d="M4 5h11v8H8l-4 3zM15 9h5v8l-3-2h-6v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-deur" viewBox="0 0 24 24"><path d="M4 21V4h16v17M2 21h20M4 9h16M4 14h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-dak" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7M5 10v10h14V10" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-kwast" viewBox="0 0 24 24"><path d="M4 20c2 0 4-1 4-4l7-7-3-3-7 7c-3 0-4 2-4 4zM14 4l3-1 4 4-1 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-druppel" viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-vlam" viewBox="0 0 24 24"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-7 2 1 3 3 3 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-bliksem" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-huis" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9H3zM10 20v-6h4v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-ster" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol><symbol id="i-sectionaal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2.5" y="5" width="14" height="15" rx="1"/><path d="M2.5 10h14M2.5 15h14M20.5 19V6m-2.3 2.3L20.5 6l2.3 2.3"/></g></symbol><symbol id="i-openslaand" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3.5 4.5 11 3v18l-7.5-1.5zM20.5 4.5 13 3v18l7.5-1.5z"/><path d="M9 11v2.5M15 11v2.5"/></g></symbol><symbol id="i-bedrijfsdeur" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="2.5" y="3" width="19" height="4" rx="1"/><path d="M4.5 7v14M19.5 7v14M7 10.5h10M7 13.5h10M7 16.5h10M7 19.5h10"/></g></symbol><symbol id="i-snelloop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M4 21V3h16v18"/><path d="M7 14h10M7 17h10M7 20h10M9.5 9 12 6.5 14.5 9"/></g></symbol><symbol id="i-vraag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3.5 4.5h17v11.5H10l-4.5 4v-4h-2z"/><path d="M10 8.8a2.1 2.1 0 1 1 3.1 1.8c-.7.4-1.1.8-1.1 1.4M12 13.8h.01"/></g></symbol><symbol id="i-pijl" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-pijl-l" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 5 5.1-1.3A9.8 9.8 0 1 0 12 2.2zm0 17.9c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 1 1 12 20.1zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2z"/></symbol></svg><header class="hd"><div class="wrap hd-in"><a class="hd-logo" href="#top" aria-label="Constructabouw, naar boven" data-logo><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=801x10000:format=jpg/path/sd8f8fcbf49496b16/image/i6442d9e607b2a9bf/version/1739367454/image.jpg" width="375" height="88" alt="Constructabouw"></a><nav class="hd-nav" aria-label="Hoofdmenu"><a href="#diensten">Diensten</a><a href="#werkwijze">Werkwijze</a><a href="#vragen">Vragen</a><a href="#offerte">Contact</a></nav><a class="hd-tel" href="tel:+31513640222"><svg class="ic"><use href="#i-tel"/></svg>0513 640 222</a><a class="knop knop-cta hd-knop" href="#offerte">Offerte aanvragen</a></div></header><main><section class="hero" aria-labelledby="hero-kop"><div class="hero-tekst"><p class="hero-slogan">Creatief, concreet, constructief</p><h1 id="hero-kop">Bouwbedrijf in Heerenveen</h1><p class="hero-zin">Van een verrot kozijn tot een nieuwe woning. Alles is vooraf doorgesproken: prijs, afspraken en materialen.</p><ul class=vinken><li><svg class="ic"><use href="#i-check"/></svg>BouwGarant</li><li><svg class="ic"><use href="#i-check"/></svg>VCA gecertificeerd</li><li><svg class="ic"><use href="#i-check"/></svg>Particulier en zakelijk</li><li><svg class="ic"><use href="#i-check"/></svg>Opgericht in 2005</li></ul><div class="hero-acties"><a class="knop knop-cta" href="#offerte">Vrijblijvend offerte aanvragen<svg class="ic"><use href="#i-pijl"/></svg></a><a class="knop knop-lijn" href="tel:+31513640222"><svg class="ic"><use href="#i-tel"/></svg>0513 640 222</a></div><div class="hero-snel"><p>Waar kunnen we u mee helpen?</p><ul><li><a href="#offerte" data-product="Verbouwing">Verbouwing</a></li><li><a href="#offerte" data-product="Nieuwbouw">Nieuwbouw</a></li><li><a href="#offerte" data-product="Renovatie">Renovatie</a></li><li><a href="#offerte" data-product="Bedrijfspand">Bedrijfspand</a></li><li><a href="#offerte" data-product="Onderhoud">Onderhoud</a></li></ul></div></div><picture class="hero-achtergrond"><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=1056x10000:format=jpg/path/sd8f8fcbf49496b16/image/i77904335e4f6c44c/version/1727790906/image.jpg" width="1056" height="704" alt="Het team van Constructabouw" fetchpriority="high"></picture><p class="hero-kaart"><svg class="ic"><use href="#i-gesprek"/></svg><span><b>Bouwplannen?</b> Wij denken met u mee<br><a href="tel:+31513640222">0513 640 222</a></span></p></section><section class="usp" aria-label="Waarom Constructabouw in het kort"><div class="wrap usp-in"><div><svg class="ic"><use href="#i-ster"/></svg><p><b>4,8 op Google</b>uit 10 beoordelingen</p></div><div><svg class="ic"><use href="#i-schild"/></svg><p><b>BouwGarant</b>keurmerk in de bouw</p></div><div><svg class="ic"><use href="#i-check"/></svg><p><b>VCA</b>al onze medewerkers</p></div><div><svg class="ic"><use href="#i-pin"/></svg><p><b>Heerenveen</b>midden in Friesland</p></div></div></section><section class="diensten" id="diensten" aria-labelledby="diensten-kop"><div class="wrap"><div class="kop-rij"><h2 id="diensten-kop">Klein klusje of groot project</h2><p>Elk project krijgt dezelfde aandacht.</p></div><div class="tegels"><a class="tegel tegel-groot" href="#offerte" data-product="Verbouwing"><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sd8f8fcbf49496b16/image/i06fb4e16e6c88dcc/version/1766392126/image.jpg" width="1200" height="800" alt="Uitbouw met grote glazen pui" loading="lazy"><span class="tegel-tekst"><b>Verbouw</b><span>Uw woonwensen, uitgewerkt met bouwkundig advies.</span></span></a><a class="tegel" href="#offerte" data-product="Nieuwbouw"><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sd8f8fcbf49496b16/image/i6c949fb322c5fa2b/version/1766392139/image.jpg" width="1200" height="800" alt="Zwarte schuurwoning" loading="lazy"><span class="tegel-tekst"><b>Nieuwbouw</b><span>Een nieuwe woning, van schuurhuis tot villa.</span></span></a><a class="tegel" href="#offerte" data-product="Renovatie"><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=1920x400:format=jpg/path/sd8f8fcbf49496b16/image/i8ca31a0beb8a06b4/version/1766392151/image.jpg" width="1200" height="800" alt="Gerenoveerde boerderij met rode pannen" loading="lazy"><span class="tegel-tekst"><b>Renovatie</b><span>Ook een oude boerderij die aan vervanging toe lijkt.</span></span></a><a class="tegel tegel-blauw" href="#offerte" data-product="Bedrijfspand"><svg class="ic tegel-ic"><use href="#i-deur"/></svg><span class="tegel-tekst"><b>Bedrijfspand</b><span>Nieuwbouw en verbouw voor ondernemers.</span></span></a><a class="tegel tegel-vlak" href="#offerte" data-product="Onderhoud"><svg class="ic tegel-ic"><use href="#i-check"/></svg><span class="tegel-tekst"><b>Onderhoud</b><span>Een verrot kozijn? Ook daarvoor kunt u bellen.</span></span></a></div></div></section><section class="waarom" aria-labelledby="waarom-kop"><div class="wrap"><div class="kop-rij kop-licht"><h2 id="waarom-kop">Waarom Constructabouw</h2><p>We bouwen met drie C&#x27;s.</p></div><div class="waarom-grid"><div class="waarom-item"><svg class="ic"><use href="#i-ster"/></svg><h3>Creatief</h3><p>We denken mee over uw woonwensen.</p></div><div class="waarom-item"><svg class="ic"><use href="#i-euro"/></svg><h3>Concreet</h3><p>Prijs, afspraken en materiaal liggen vast voor we beginnen.</p></div><div class="waarom-item"><svg class="ic"><use href="#i-huis"/></svg><h3>Constructief</h3><p>Vakkundig en degelijk uitgevoerd.</p></div><div class="waarom-item"><svg class="ic"><use href="#i-schild"/></svg><h3>Veilig</h3><p>Al onze medewerkers hebben VCA.</p></div></div></div></section><section class="over" aria-labelledby="over-kop"><div class="wrap over-in"><div class="over-fotos"><img class="over-foto-1" src="https://image.jimcdn.com/app/cms/image/transf/dimension=960x/path/sd8f8fcbf49496b16/backgroundarea/icf06d0b19b8541cc/version/1707388445/image.jpg" width="1200" height="1200" alt="Nieuwbouw van Constructabouw" loading="lazy"></div><div class="over-tekst"><h2 id="over-kop">Bouwbedrijf uit Heerenveen</h2><p>Martha Smit richtte Constructabouw op in 2005. Ze raakte besmet met het bouwvirus toen ze bij een projectontwikkelaar werkte.</p><p>Ons team is trots op wat het bouwt. Voor specialistisch werk hebben we vaste partners.</p><ul class='vinken vinken-donker'><li><svg class="ic"><use href="#i-check"/></svg>Nieuwbouw</li><li><svg class="ic"><use href="#i-check"/></svg>Verbouw</li><li><svg class="ic"><use href="#i-check"/></svg>Restauratie</li></ul><div class="knoppen"><a class="knop knop-cta" href="#offerte">Vrijblijvend offerte aanvragen</a><a class='knop knop-rand' href='#vragen'>Veelgestelde vragen</a></div></div></div></section><section class="werkwijze" id="werkwijze" aria-labelledby="werkwijze-kop"><div class="wrap"><div class="kop-rij"><h2 id="werkwijze-kop">Zo gaat het</h2><p>Van uw vraag tot een klus die klaar is.</p></div><ol class="stappen n4"><li><span class="stap-ic"><svg class="ic"><use href="#i-tel"/></svg></span><h3>U belt of mailt</h3><p>Vertel wat er moet gebeuren.</p></li><li><span class="stap-ic"><svg class="ic"><use href="#i-gesprek"/></svg></span><h3>Persoonlijk advies</h3><p>We bespreken uw situatie en wensen.</p></li><li><span class="stap-ic"><svg class="ic"><use href="#i-euro"/></svg></span><h3>Offerte</h3><p>U krijgt vrijblijvend een offerte.</p></li><li><span class="stap-ic"><svg class="ic"><use href="#i-check"/></svg></span><h3>Aan de slag</h3><p>Na uw akkoord gaan we voor u aan het werk.</p></li></ol></div></section><section class="projecten" id="projecten" aria-labelledby="projecten-kop"><div class="wrap"><div class="kop-rij"><h2 id="projecten-kop">Een greep uit ons werk</h2><p>Gebouwd in Friesland.</p></div><ul class="galerij"><li class="g-groot"><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=960x/path/sd8f8fcbf49496b16/backgroundarea/idb9b698a47a55e21/version/1707232935/image.jpg" width="1200" height="1200" alt="Uitbouw" loading="lazy"><span>Uitbouw</span></li><li><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=960x/path/sd8f8fcbf49496b16/backgroundarea/i6481fbf32397488f/version/1756980244/image.jpg" width="1200" height="1200" alt="Villa" loading="lazy"><span>Villa</span></li><li><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=960x/path/sd8f8fcbf49496b16/backgroundarea/i7ea711a64e6ea5b0/version/1707233030/image.jpg" width="1200" height="1200" alt="Dak met zonnepanelen" loading="lazy"><span>Dak met zonnepanelen</span></li><li><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=960x/path/sd8f8fcbf49496b16/backgroundarea/i4466a222e62c698b/version/1707232870/image.jpg" width="1200" height="1200" alt="Woonboerderij" loading="lazy"><span>Woonboerderij</span></li><li><img src="https://image.jimcdn.com/app/cms/image/transf/dimension=960x/path/sd8f8fcbf49496b16/backgroundarea/i1792d9d6d816b674/version/1707316235/image.jpg" width="1200" height="1200" alt="Veranda" loading="lazy"><span>Veranda</span></li></ul></div></section><section class="offerte" id="offerte" aria-labelledby="offerte-kop"><div class="wrap offerte-in"><div class="offerte-form"><h2 id="offerte-kop">Vrijblijvend een offerte aanvragen</h2><p class="offerte-sub">Beantwoord een paar korte vragen. Daarna nemen we contact met u op.</p><form class="form kh" action="#" method="post" data-stappen="3"><div class="kh-top"><span class="kh-teller" aria-live="polite">Stap <b>1</b> van 3</span></div><div class="kh-balk" aria-hidden="true"><span></span></div><div class="kh-gekozen"></div><fieldset class="kh-stap" data-stap="1"><legend class="kh-vraag">Waar kunnen we u mee helpen?</legend><p class="kh-hint">Kies wat het beste past.</p><div class="kh-opties kh-kaarten"><label class="kh-optie"><input type="radio" name="product" value="Verbouwing" data-kort="Verbouwing"><span class="kh-beeld"><svg class="ic"><use href="#i-sleutel"/></svg></span><span class="kh-rondje" aria-hidden="true"></span><span class="kh-label">Verbouwing</span></label><label class="kh-optie"><input type="radio" name="product" value="Nieuwbouw" data-kort="Nieuwbouw"><span class="kh-beeld"><svg class="ic"><use href="#i-huis"/></svg></span><span class="kh-rondje" aria-hidden="true"></span><span class="kh-label">Nieuwbouw</span></label><label class="kh-optie"><input type="radio" name="product" value="Renovatie" data-kort="Renovatie"><span class="kh-beeld"><svg class="ic"><use href="#i-kwast"/></svg></span><span class="kh-rondje" aria-hidden="true"></span><span class="kh-label">Renovatie</span></label><label class="kh-optie"><input type="radio" name="product" value="Bedrijfspand" data-kort="Bedrijfspand"><span class="kh-beeld"><svg class="ic"><use href="#i-deur"/></svg></span><span class="kh-rondje" aria-hidden="true"></span><span class="kh-label">Bedrijfspand</span></label><label class="kh-optie"><input type="radio" name="product" value="Onderhoud" data-kort="Onderhoud"><span class="kh-beeld"><svg class="ic"><use href="#i-check"/></svg></span><span class="kh-rondje" aria-hidden="true"></span><span class="kh-label">Onderhoud</span></label><label class="kh-optie"><input type="radio" name="product" value="Andere klus" data-kort="Andere klus"><span class="kh-beeld"><svg class="ic"><use href="#i-vraag"/></svg></span><span class="kh-rondje" aria-hidden="true"></span><span class="kh-label">Andere klus</span></label></div></fieldset><fieldset class="kh-stap" data-stap="2"><legend class="kh-vraag">Waar is het voor?</legend><div class="kh-opties kh-lijst"><label class="kh-optie"><input type="radio" name="tweede" value="Woning" data-kort="Woning"><span class="kh-rondje" aria-hidden="true"></span><span class="kh-label">Woning</span></label><label class="kh-optie"><input type="radio" name="tweede" value="Bedrijfspand" data-kort="Bedrijfspand"><span class="kh-rondje" aria-hidden="true"></span><span class="kh-label">Bedrijfspand</span></label><label class="kh-optie"><input type="radio" name="tweede" value="Appartementencomplex" data-kort="Appartementencomplex"><span class="kh-rondje" aria-hidden="true"></span><span class="kh-label">Appartementencomplex</span></label></div></fieldset><fieldset class="kh-stap" data-stap="3"><legend class="kh-vraag">Hoe kunnen we u bereiken?</legend><div class="velden"><label class="breed">Naam<input name="naam" autocomplete="name" placeholder="Je volledige naam" required></label><label class="breed">E-mailadres<input name="email" type="email" autocomplete="email" placeholder="naam@voorbeeld.nl" required></label><label>Telefoonnummer<input name="telefoon" type="tel" autocomplete="tel" placeholder="06 12345678"></label><label>Postcode<input name="postcode" autocomplete="postal-code" placeholder="1234 AB"></label><label class="breed">Toelichting (optioneel)<textarea name="bericht" rows="3" placeholder="Omschrijf kort wat er moet gebeuren"></textarea></label></div><label class="akkoord"><input type="checkbox" required> Ik ga akkoord met de verwerking van mijn gegevens volgens het privacybeleid.</label><div class="kh-verstuur"><button class="knop knop-cta" type="submit">Verstuur aanvraag<svg class="ic"><use href="#i-pijl"/></svg></button></div></fieldset><button type="button" class="kh-terug" hidden><svg class="ic"><use href="#i-pijl-l"/></svg>Vorige vraag</button><p class="kh-gratis"><svg class="ic"><use href="#i-check"/></svg>Vrijblijvend</p></form></div><aside class="contactkaart" aria-label="Direct contact"><h3>Liever direct contact?</h3><a class="ck-rij" href="tel:+31513640222"><svg class="ic"><use href="#i-tel"/></svg><span><b>Bellen</b>0513 640 222</span></a><a class="ck-rij" href="mailto:info@constructabouw.nl"><svg class="ic"><use href="#i-mail"/></svg><span><b>E-mail</b>info@constructabouw.nl</span></a><p class="ck-rij"><svg class="ic"><use href="#i-pin"/></svg><span><b>Adres</b>Businesspark Friesland-West 25<br>8447 SL Heerenveen</span></p><p class="ck-storing"><svg class="ic"><use href="#i-check"/></svg>Vrijblijvend en persoonlijk</p></aside></div></section><section class="vragen" id="vragen" aria-labelledby="vragen-kop"><div class="wrap vragen-in"><div class="vragen-intro"><h2 id="vragen-kop">Vragen die we vaak horen</h2><p>Staat uw vraag er niet tussen? Bel ons gerust.</p><a class="knop knop-rand" href="tel:+31513640222"><svg class="ic"><use href="#i-tel"/></svg>Bel ons</a></div><div class="vragen-lijst"><details><summary>Zijn jullie aangesloten bij BouwGarant?</summary><p>Ja, en ook bij Bouwend Nederland.</p></details><details><summary>Doen jullie ook kleine klussen?</summary><p>Ja, zelfs een enkel verrot kozijn.</p></details><details><summary>Weet ik vooraf wat het kost?</summary><p>Ja, prijs, afspraken en materiaalkeuze bespreken we voor de start.</p></details><details><summary>Werken jullie aan boerderijen?</summary><p>Ja, renovatie van oude boerderijen doen we ook.</p></details></div></div></section><section class="slot" aria-labelledby="slot-kop"><div class="wrap slot-in"><div><h2 id="slot-kop">Bouwplannen in Heerenveen of omgeving?</h2><p>Bel ons of vraag vrijblijvend een offerte aan.</p></div><div class="knoppen"><a class="knop knop-cta" href="tel:+31513640222"><svg class="ic"><use href="#i-tel"/></svg>0513 640 222</a><a class="knop knop-lijn" href="mailto:info@constructabouw.nl"><svg class="ic"><use href="#i-mail"/></svg>E-mail</a></div></div></section></main><footer class="ft"><div class="wrap ft-in"><div class="ft-merk"><p class="ft-naam">Constructabouw</p><p>Bouwbedrijf uit Heerenveen.</p></div><div><h3>Diensten</h3><ul><li><a href="#diensten">Verbouw</a></li><li><a href="#diensten">Nieuwbouw</a></li><li><a href="#diensten">Renovatie</a></li><li><a href="#diensten">Bedrijfspand</a></li><li><a href="#diensten">Onderhoud</a></li></ul></div><div><h3>Informatie</h3><ul><li><a href="#diensten">Diensten</a></li><li><a href="#werkwijze">Werkwijze</a></li><li><a href="#vragen">Vragen</a></li><li><a href="#offerte">Contact</a></li></ul></div><div><h3>Contact</h3><ul><li><a href="tel:+31513640222">0513 640 222</a></li><li><a href="mailto:info@constructabouw.nl">info@constructabouw.nl</a></li><li>Businesspark Friesland-West 25</li><li>8447 SL Heerenveen</li></ul></div></div><div class="wrap ft-bot"><span>Constructabouw, Heerenveen</span><span><a href="#top">Privacyverklaring</a> <a href="#top">Algemene voorwaarden</a></span></div></footer><script>(function(){
+var f=document.querySelector('form.kh');if(!f)return;f.classList.add('kh-js');
+var st=[].slice.call(f.querySelectorAll('.kh-stap')),n=st.length,cur=0,
+teller=f.querySelector('.kh-teller b'),balk=f.querySelector('.kh-balk span'),gek=f.querySelector('.kh-gekozen'),terug=f.querySelector('.kh-terug');
+function keuze(i){var r=st[i].querySelector('input[type=radio]:checked');return r?r.getAttribute('data-kort'):null;}
+function toon(i,focus){cur=Math.max(0,Math.min(n-1,i));st.forEach(function(s,j){s.hidden=j!==cur;});
+teller.textContent=cur+1;balk.style.transform='scaleX('+((cur+1)/n)+')';terug.hidden=cur===0;gek.innerHTML='';
+for(var j=0;j<cur;j++){var k=keuze(j);if(!k)continue;var b=document.createElement('button');b.type='button';b.className='kh-chip';b.textContent=k;
+(function(t){b.addEventListener('click',function(){toon(t,true);});})(j);gek.appendChild(b);}
+if(cur>0){var w=document.createElement('button');w.type='button';w.className='kh-wijzig';w.textContent='Wijzig';w.addEventListener('click',function(){toon(0,true);});gek.appendChild(w);}
+if(focus){var kaart=f.closest('.offerte-form')||f;if(kaart.getBoundingClientRect().top<0)kaart.scrollIntoView({block:'start'});var v=st[cur].querySelector('legend');if(v){v.setAttribute('tabindex','-1');v.focus({preventScroll:true});}}}
+st.forEach(function(s,i){if(i===n-1)return;s.addEventListener('change',function(){setTimeout(function(){toon(i+1,true);},220);});});
+terug.addEventListener('click',function(){toon(cur-1,true);});
+document.querySelectorAll('a[data-product]').forEach(function(a){a.addEventListener('click',function(){
+var r=f.querySelector('input[name=product][value="'+a.getAttribute('data-product')+'"]');if(r){r.checked=true;toon(1);}});});
+toon(0);})();</script><nav class="np-mbar" aria-label="Snel contact"><a class="np-t" href="tel:+31513640222">Bellen</a><a class="np-o" href="#offerte">Offerte</a></nav><script>document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var m=f.querySelector('.np-formmelding');if(!m){m=document.createElement('p');m.className='np-formmelding';m.setAttribute('role','status');m.textContent='Dit is een ontwerpvoorstel: het formulier verstuurt nog niets.';f.appendChild(m);}});});</script><script src="/assets/teller.js" defer></script></body></html>
